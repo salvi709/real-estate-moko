@@ -1,0 +1,926 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ATELIER ESTATES — Spaces that move you.</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="088367e65493cedb===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'warm-ivory': '#F4F0E8',
+        'espresso': '#29251F',
+        'espresso-deep': '#1F1B15',
+        'antique-brass': '#A58A62',
+        'antique-brass-dark': '#725B37',
+        'stone': '#E4DED3',
+        'stone-border': '#CDC5BC',
+        'pure-white': '#FFFFFF',
+        'muted-taupe': '#777168',
+        'error': '#93000A',
+        'light-primary': '#29251F',
+        'light-on-primary': '#F4F0E8',
+        'light-secondary': '#A58A62',
+        'light-on-secondary': '#1F1B15',
+        'light-surface': '#F4F0E8',
+        'light-on-surface': '#29251F',
+        'light-surface-card': '#FFFFFF',
+        'light-on-surface-card': '#29251F',
+        'light-surface-stone': '#E4DED3',
+        'light-on-surface-stone': '#29251F',
+        'light-surface-espresso': '#29251F',
+        'light-on-surface-espresso': '#F4F0E8',
+        'light-outline': '#E4DED3',
+        'light-outline-strong': '#CDC5BC',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '10px',
+        'lg': '14px',
+        'xl': '18px',
+        '2xl': '22px',
+        'full': '9999px',
+      },
+      spacing: {
+        'xs': '4px',
+        'sm': '8px',
+        'md': '16px',
+        'lg': '24px',
+        'xl': '32px',
+        '2xl': '48px',
+        '3xl': '64px',
+        'section': '96px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Instrument Serif"', 'sans-serif'],
+        'headline': ['"Instrument Serif"', 'sans-serif'],
+        'title': ['"Manrope"', 'sans-serif'],
+        'body': ['"Manrope"', 'sans-serif'],
+        'label': ['"Manrope"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-xl': ['72px', { lineHeight: '76px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'display-xl-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-lg': ['44px', { lineHeight: '50px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '400' }],
+        'headline-md': ['36px', { lineHeight: '42px', letterSpacing: '0px', fontWeight: '400' }],
+        'headline-md-mobile': ['26px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '400' }],
+        'headline-sm': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '400' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '500' }],
+        'title-md': ['17px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '500' }],
+        'body-lg': ['17px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['12px', { lineHeight: '16px', letterSpacing: '1.5px', fontWeight: '600' }],
+        'label-md': ['11px', { lineHeight: '14px', letterSpacing: '1.5px', fontWeight: '600' }],
+        'label-sm': ['10px', { lineHeight: '14px', letterSpacing: '2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '200ms',
+        'image-reveal': '500ms',
+        'surface-enter': '300ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'image-reveal': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.25, 0.1, 0.25, 1)',
+        'image-reveal': 'cubic-bezier(0.16, 1, 0.3, 1)',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&amp;family=Manrope:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+    @keyframes fadeUpIn {
+      from { opacity: 0; transform: translateY(18px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .hero-enter {
+      animation: fadeUpIn 700ms cubic-bezier(0.16, 1, 0.3, 1) both;
+    }
+    .hero-enter-delay-1 { animation-delay: 120ms; }
+    .hero-enter-delay-2 { animation-delay: 240ms; }
+    .reveal-section {
+      transition: transform 600ms cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .hero-enter, .hero-enter-delay-1, .hero-enter-delay-2 { animation: none; }
+      .reveal-section { transition: none; }
+    }
+  </style>
+</head>
+<body class="bg-warm-ivory text-espresso font-body antialiased selection:bg-antique-brass selection:text-espresso-deep">
+
+  <!-- Softly Contained Floating Navigation -->
+  <header class="fixed top-0 left-0 right-0 z-50 px-md lg:px-2xl pt-md pointer-events-none">
+    <div id="site-nav-bar" class="pointer-events-auto max-w-[1360px] mx-auto px-lg py-sm rounded-xl border border-warm-ivory/15 bg-espresso-deep/80 text-warm-ivory shadow-sm transition-colors duration-surface-enter flex items-center justify-between gap-lg">
+      <!-- Wordmark -->
+      <a href="#hero" class="flex items-center gap-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-antique-brass rounded-sm px-xs py-xs">
+        <span data-design-text-token="label-lg" class="font-body text-label-lg uppercase tracking-widest whitespace-nowrap">ATELIER E S T A T E S</span>
+      </a>
+
+      <!-- Primary Navigation with Subtle Animated Underline -->
+      <nav aria-label="Primary" class="hidden lg:flex items-center gap-xl">
+        <a href="#hero" data-design-text-token="label-md" class="nav-link relative py-xs font-body text-label-md uppercase tracking-widest text-antique-brass transition-colors duration-state-change">Home</a>
+        <a href="#featured-properties" data-design-text-token="label-md" class="nav-link relative py-xs font-body text-label-md uppercase tracking-widest hover:text-antique-brass transition-colors duration-state-change">Properties</a>
+        <a href="#property-search" data-design-text-token="label-md" class="nav-link relative py-xs font-body text-label-md uppercase tracking-widest hover:text-antique-brass transition-colors duration-state-change">Buy</a>
+        <a href="#property-search" data-design-text-token="label-md" class="nav-link relative py-xs font-body text-label-md uppercase tracking-widest hover:text-antique-brass transition-colors duration-state-change">Rent</a>
+        <a href="#property-search" data-design-text-token="label-md" class="nav-link relative py-xs font-body text-label-md uppercase tracking-widest hover:text-antique-brass transition-colors duration-state-change">Commercial</a>
+        <a href="#about-agency" data-design-text-token="label-md" class="nav-link relative py-xs font-body text-label-md uppercase tracking-widest hover:text-antique-brass transition-colors duration-state-change">About</a>
+      </nav>
+
+      <!-- Right Action -->
+      <div class="flex items-center gap-sm">
+        <a href="#inquiry-section" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="hidden sm:inline-flex items-center justify-center gap-xs bg-warm-ivory text-espresso px-lg py-sm rounded-md border border-warm-ivory hover:bg-antique-brass hover:border-antique-brass hover:text-espresso-deep transition-colors duration-state-change uppercase tracking-widest">
+          <span data-design-text-token="label-lg" class="font-body text-label-lg uppercase">Contact Us</span>
+        </a>
+        <button id="mobile-menu-btn" type="button" aria-label="Open navigation menu" class="lg:hidden inline-flex items-center justify-center w-10 h-10 border border-stone-border/40 rounded-md">
+          <span class="material-symbols-outlined">menu</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Drawer -->
+    <div id="mobile-nav-drawer" hidden class="pointer-events-auto lg:hidden mt-xs max-w-[1360px] mx-auto bg-warm-ivory text-espresso border border-stone rounded-xl px-lg py-lg shadow-md flex flex-col gap-md">
+      <a href="#hero" class="font-body text-label-lg uppercase py-xs border-b border-stone">Home</a>
+      <a href="#featured-properties" class="font-body text-label-lg uppercase py-xs border-b border-stone">Properties</a>
+      <a href="#property-search" class="font-body text-label-lg uppercase py-xs border-b border-stone">Buy</a>
+      <a href="#property-search" class="font-body text-label-lg uppercase py-xs border-b border-stone">Rent</a>
+      <a href="#property-search" class="font-body text-label-lg uppercase py-xs border-b border-stone">Commercial</a>
+      <a href="#about-agency" class="font-body text-label-lg uppercase py-xs border-b border-stone">About</a>
+      <a href="#inquiry-section" class="inline-flex items-center justify-center bg-espresso text-warm-ivory px-lg py-md rounded-md uppercase tracking-widest mt-xs">
+        <span class="font-body text-label-lg uppercase">Contact Us</span>
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero — Framed Architectural Monograph Composition -->
+    <section id="hero" class="pt-md px-md lg:px-2xl">
+      <div class="relative max-w-[1360px] mx-auto min-h-[780px] rounded-2xl overflow-hidden bg-espresso-deep text-warm-ivory flex flex-col justify-end p-lg lg:p-3xl pb-2xl">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrDpyAXF_3UIdNiDWU-R3uM0ZC6jAsNbx6HkfdxZweibFGWpVdkAs3Cu5PFGQHBw3_z-2_o6TWq_jmglK4Qo13SIqztztnl8yIdp9XBZfiRyiA11HWL8BRiAq5pZMRnxgLx7yafuuijSKqUm6ZCY0jZrHsJvv7EirpEsNssMKSKF6V2-hRyW8ox0GUe9Wd-RmCbZWFqP7UqV2SzkLM08z008jD7n6_gxMzntjo8AwzjA8r6hVA" alt="Contemporary luxury villa crafted from warm limestone and dark timber with infinity pool at dusk" class="absolute inset-0 w-full h-full object-cover" data-stitch-original-src="2e6afca155786124===../../images/hero_villa.jpg">
+        <!-- Refined gradient scrim for editorial contrast -->
+        <div class="absolute inset-0 bg-gradient-to-t from-espresso-deep/90 via-espresso-deep/45 to-espresso-deep/35 pointer-events-none"></div>
+
+        <div class="relative z-10 grid grid-cols-1 lg:grid-cols-12 items-end gap-xl pt-32 pb-lg">
+          <!-- Asymmetric Left Editorial Block -->
+          <div class="lg:col-span-8 flex flex-col gap-lg hero-enter">
+            <div class="inline-flex items-center gap-sm self-start bg-espresso-deep/75 border border-warm-ivory/20 rounded-sm px-md py-xs">
+              <span class="w-1.5 h-1.5 rounded-full bg-antique-brass" aria-hidden="true"></span>
+              <span data-design-text-token="label-sm" class="font-body text-label-sm uppercase text-warm-ivory tracking-widest">International Architectural Advisory</span>
+            </div>
+
+            <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-xl" class="font-headline text-display-xl-mobile md:text-display-xl text-warm-ivory text-balance">Spaces that move you.</h1>
+
+            <p data-design-text-token="body-lg" class="font-body text-body-lg text-warm-ivory/90 max-w-prose text-pretty hero-enter hero-enter-delay-1">
+              Discover exceptional properties and find a place that feels like yours.
+            </p>
+
+            <div class="flex flex-wrap items-center gap-md pt-xs hero-enter hero-enter-delay-2">
+              <a href="#featured-properties" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-sm bg-espresso text-warm-ivory px-xl py-md rounded-md border border-antique-brass hover:bg-antique-brass hover:text-espresso-deep transition-colors duration-state-change uppercase tracking-widest">
+                <span data-design-text-token="label-lg" class="font-body text-label-lg uppercase">Explore Properties</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </a>
+              <a href="#editorial-intro" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center bg-espresso-deep/65 text-warm-ivory px-xl py-md rounded-md border border-warm-ivory/45 hover:bg-warm-ivory hover:text-espresso transition-colors duration-state-change uppercase tracking-widest">
+                <span data-design-text-token="label-lg" class="font-body text-label-lg uppercase">Discover Our Approach</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Asymmetric Right Floating Architectural Detail Card -->
+          <div class="lg:col-span-4 flex flex-col lg:items-end justify-end gap-lg hero-enter hero-enter-delay-2">
+            <div class="bg-espresso-deep/85 border border-warm-ivory/20 rounded-xl p-lg max-w-xs w-full flex flex-col gap-sm">
+              <div class="flex items-center justify-between">
+                <span class="font-body text-label-sm uppercase text-antique-brass tracking-widest">Featured Monograph</span>
+                <span class="font-body text-label-sm uppercase text-warm-ivory/75 tabular-nums">01 / 04</span>
+              </div>
+              <p class="font-headline text-headline-sm text-warm-ivory">Villa Solis, Lake Como</p>
+              <p class="font-body text-body-sm text-warm-ivory/80 tabular-nums">640 m² · Limestone &amp; Timber · Demo</p>
+            </div>
+
+            <a href="#property-search" class="inline-flex items-center gap-sm text-warm-ivory/90 hover:text-antique-brass transition-colors duration-state-change">
+              <span data-design-text-token="label-sm" class="font-body text-label-sm uppercase tracking-widest">Scroll to explore</span>
+              <span class="material-symbols-outlined text-title-md">south</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Elevated Floating Property Search Panel -->
+    <section id="property-search" class="relative z-20 max-w-[1240px] mx-auto px-lg lg:px-2xl -mt-12">
+      <div class="bg-pure-white border border-stone rounded-xl p-lg lg:p-xl shadow-md">
+        <!-- Category Tabs -->
+        <div class="flex flex-wrap items-center justify-between gap-md border-b border-stone pb-md mb-lg">
+          <div class="flex items-center gap-sm" role="tablist" aria-label="Search category">
+            <button type="button" role="tab" aria-selected="true" data-search-tab="buy" class="search-tab font-body text-label-lg uppercase px-md py-xs rounded-sm bg-espresso text-warm-ivory transition-colors duration-state-change cursor-pointer">Buy</button>
+            <button type="button" role="tab" aria-selected="false" data-search-tab="rent" class="search-tab font-body text-label-lg uppercase px-md py-xs rounded-sm bg-warm-ivory text-espresso hover:bg-stone transition-colors duration-state-change cursor-pointer">Rent</button>
+            <button type="button" role="tab" aria-selected="false" data-search-tab="commercial" class="search-tab font-body text-label-lg uppercase px-md py-xs rounded-sm bg-warm-ivory text-espresso hover:bg-stone transition-colors duration-state-change cursor-pointer">Commercial</button>
+          </div>
+          <span id="search-status-label" class="font-body text-body-sm text-muted-taupe">Curated residential &amp; commercial advisory</span>
+        </div>
+
+        <!-- Delicate Divided Search Controls -->
+        <form id="hero-search-form" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-md items-end">
+          <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="lg:col-span-4 flex flex-col gap-xs">
+            <span data-design-text-token="label-md" class="font-body text-label-md uppercase text-espresso">Location</span>
+            <div class="relative flex items-center">
+              <span class="material-symbols-outlined absolute left-md text-antique-brass-dark text-title-md pointer-events-none" aria-hidden="true">location_on</span>
+              <input id="search-location" type="text" placeholder="Lisbon, Lake Como, Zurich..." class="w-full bg-warm-ivory/40 border border-stone-border rounded-md pl-2xl pr-md py-sm font-body text-body-md text-espresso placeholder:text-muted-taupe focus:border-antique-brass focus:ring-1 focus:ring-antique-brass focus:outline-none transition-colors duration-state-change">
+            </div>
+          </label>
+
+          <label data-component-id="select-native" data-component-type="select" data-component-variant="native" class="lg:col-span-3 flex flex-col gap-xs">
+            <span data-design-text-token="label-md" class="font-body text-label-md uppercase text-espresso">Property type</span>
+            <select id="search-type" class="w-full bg-warm-ivory/40 border border-stone-border rounded-md px-md py-sm font-body text-body-md text-espresso focus:border-antique-brass focus:ring-1 focus:ring-antique-brass focus:outline-none transition-colors duration-state-change">
+              <option value="all">All property types</option>
+              <option value="villa">Architectural Villa</option>
+              <option value="apartment">Penthouse &amp; Apartment</option>
+              <option value="commercial">Commercial Space</option>
+              <option value="land">Land &amp; Estate Plot</option>
+            </select>
+          </label>
+
+          <label data-component-id="select-native" data-component-type="select" data-component-variant="native" class="lg:col-span-3 flex flex-col gap-xs">
+            <span data-design-text-token="label-md" class="font-body text-label-md uppercase text-espresso">Budget</span>
+            <select id="search-budget" class="w-full bg-warm-ivory/40 border border-stone-border rounded-md px-md py-sm font-body text-body-md text-espresso focus:border-antique-brass focus:ring-1 focus:ring-antique-brass focus:outline-none transition-colors duration-state-change">
+              <option value="any">Any budget</option>
+              <option value="1-3">€1M – €3M</option>
+              <option value="3-7">€3M – €7M</option>
+              <option value="7+">€7M+</option>
+            </select>
+          </label>
+
+          <div class="lg:col-span-2">
+            <button type="submit" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-full inline-flex items-center justify-center gap-sm bg-espresso text-warm-ivory px-lg py-sm h-10 rounded-md border border-espresso hover:bg-espresso-deep transition-colors duration-state-change uppercase tracking-widest cursor-pointer">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">search</span>
+              <span data-design-text-token="label-lg" class="font-body text-label-lg uppercase">Search</span>
+            </button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <!-- Editorial Introduction with Overlapping Architectural Composition -->
+    <section id="editorial-intro" class="reveal-section max-w-[1360px] mx-auto px-lg lg:px-2xl py-2xl lg:py-section">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-2xl lg:gap-3xl items-center">
+        <div class="lg:col-span-5 flex flex-col gap-lg">
+          <span data-design-text-token="label-md" class="font-body text-label-md uppercase text-antique-brass-dark tracking-widest">Our Philosophy</span>
+          <h2 data-design-text-token="display-lg" class="font-headline text-display-lg-mobile lg:text-display-lg text-espresso text-balance">
+            More than finding a property. Finding your place.
+          </h2>
+          <p data-design-text-token="body-lg" class="font-body text-body-lg text-espresso/90 max-w-prose text-pretty">
+            Atelier Estates is an international real estate consultancy built on architectural appreciation and quiet discretion. Whether advising on a lakeside villa, a light-filled city apartment, or a landmark commercial acquisition, we begin with how a space makes you feel.
+          </p>
+          <div class="pt-md border-t border-stone grid grid-cols-2 gap-lg">
+            <div class="flex flex-col gap-xs">
+              <span class="font-headline text-headline-md text-espresso tabular-nums">12+ Markets</span>
+              <span class="font-body text-label-md uppercase text-antique-brass-dark">European &amp; Global</span>
+            </div>
+            <div class="flex flex-col gap-xs">
+              <span class="font-headline text-headline-md text-espresso tabular-nums">Private Desk</span>
+              <span class="font-body text-label-md uppercase text-antique-brass-dark">Off-Market Access</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Overlapping Layered Image Composition -->
+        <div class="lg:col-span-7 relative pb-12 lg:pb-16">
+          <div class="lg:ml-16 overflow-hidden rounded-2xl border border-stone shadow-sm">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCdR960sFAQ0kN1izPDoTzjhw66E4uR6uRzN_XRK3j8rqCx7vPq0Chg5lWfVh6zNhLRjk7ZKUP9kV2RdT_Vm_XCFtE6HzIX1Uux1mcMjkCF01oqgprc1NxuqtPywgH-GsvVj8sS_qRwEmTkYiINpnc78GkJtEhS6tNPkn_FWHs4HlN2MPc8N7MkXLVuUOuOPE3SLdYSbbT3tYdCYd9qyTWar2_HmxyGkLo06eZngDDBNKFyvZXbYZk6uQ" alt="Sunlit minimalist living room with sculpted travertine fireplace and tall oak-framed windows" class="w-full aspect-[4/3] object-cover hover:scale-[1.03] transition-transform duration-image-reveal" data-stitch-original-src="fe41099c084ed05d===../../images/editorial_intro.jpg">
+          </div>
+          <div class="hidden sm:block absolute bottom-0 left-0 w-64 lg:w-72 overflow-hidden rounded-xl border-4 border-warm-ivory shadow-lg">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrA4QpUD3qicwVdgb0Mo0xs8lW3PdoYTTUrQlIbsoAsbTxDd-mxXezihOH942DK6QqB4auSf_WUj5QAuujzSfizLMrhFnxRsbA6I3vDkgvuJCRijpq433vNlV9HJMBJ6p072Z_IM7q2jwxl3Ha-FRQqWgCun2hcVks6y92lXlAl64YGBoOe_ejAsaZAVBKhcN-haVZbvlHxyohekwl_i2O5uGnbuRD0NzuxYvvgG-_t1qcGMctlTfbkqhMlG450" alt="Sunlit Mediterranean limestone courtyard with soft architectural archway" class="w-full aspect-[4/3] object-cover hover:scale-[1.03] transition-transform duration-image-reveal" data-stitch-original-src="248e3d1b9581ab3d===../../images/editorial_courtyard.jpg">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Reimagined Asymmetric Property Showcase -->
+    <section id="featured-properties" class="reveal-section bg-pure-white border-y border-stone py-2xl lg:py-section">
+      <div class="max-w-[1360px] mx-auto px-lg lg:px-2xl">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-lg mb-2xl">
+          <div class="flex flex-col gap-sm">
+            <span data-design-text-token="label-md" class="font-body text-label-md uppercase text-antique-brass-dark tracking-widest">Curated Portfolio · Demo Listings</span>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-espresso text-balance">Featured Properties</h2>
+          </div>
+          <a href="#inquiry-section" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-sm bg-warm-ivory text-espresso px-lg py-sm rounded-md border border-stone-border hover:border-espresso hover:bg-espresso hover:text-warm-ivory transition-colors duration-state-change uppercase tracking-widest self-start md:self-auto">
+            <span data-design-text-token="label-lg" class="font-body text-label-lg uppercase">View All Properties</span>
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+          </a>
+        </div>
+
+        <!-- Asymmetric Editorial Grid: Portrait + Landscape + Feature Pairs -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-xl items-start">
+          <!-- Property 1: Wide Landscape Hero Feature (7 cols) -->
+          <article class="lg:col-span-7 group bg-warm-ivory/45 border border-stone hover:border-antique-brass rounded-lg p-md lg:p-lg transition-colors duration-state-change flex flex-col gap-lg">
+            <div class="relative aspect-[16/10] rounded-xl overflow-hidden bg-stone">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBAS39M-vxqDDdabGtqELgn4N5Xt1PGQBJdt0bHGCw2bN1MV1UoSrYA9M6K4SXozcGdIQUieVCOadPI7vn2_BerieIE6wHNxYJ2mU9rdSpgrESy0hlIDqkF27Ydtn0Qrl5NzxbmcpEnSDoSBkA8sguA_417gCoSg6DbsoDlPL4_dhF5A6rMdFsCaUspVvM3PUQ40_uVQKOYG94z91-OPeDmahE2CFpl31JWUktwRUo6jCxnBGrdjhio" alt="Contemporary limestone villa overlooking Lake Como at golden hour" class="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-image-reveal" data-stitch-original-src="4cc6d1c784e87b6c===../../images/prop_villa_como.jpg">
+              <span class="absolute top-md left-md bg-warm-ivory/95 text-espresso font-body text-label-sm uppercase px-md py-xs rounded-sm">Villa · For Sale (Demo)</span>
+            </div>
+            <div class="flex flex-col gap-md px-xs">
+              <div class="flex flex-col sm:flex-row sm:items-baseline justify-between gap-sm">
+                <div>
+                  <h3 class="font-headline text-headline-md text-espresso">Villa Solis, Torno</h3>
+                  <p class="font-body text-body-sm text-espresso/80">Lake Como, Lombardy, Italy</p>
+                </div>
+                <span class="font-headline text-headline-sm text-espresso tabular-nums">€6,450,000</span>
+              </div>
+              <div class="pt-md border-t border-stone flex items-center justify-between gap-md">
+                <span class="font-body text-body-sm text-espresso/80 tabular-nums">5 Bed · 6 Bath · 640 m²</span>
+                <a href="#inquiry-section" class="inline-flex items-center gap-sm font-body text-label-lg uppercase text-espresso group-hover:text-antique-brass-dark transition-colors duration-state-change">
+                  <span>View Property</span>
+                  <span class="inline-flex items-center justify-center w-9 h-9 rounded-full border border-stone-border group-hover:bg-espresso group-hover:text-warm-ivory group-hover:border-espresso transition-colors duration-state-change">
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">north_east</span>
+                  </span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Property 2: Tall Editorial Portrait Feature (5 cols) -->
+          <article class="lg:col-span-5 group bg-warm-ivory/45 border border-stone hover:border-antique-brass rounded-lg p-md lg:p-lg transition-colors duration-state-change flex flex-col gap-lg">
+            <div class="relative aspect-[4/3] lg:aspect-[5/4] rounded-xl overflow-hidden bg-stone">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrD-R9VYHwi0buH90hBgWlC5Kr-Ao0WD828z15mTwwRoa23LnMFEXQKArKpkU5M-zzP0lhPb7-SMRzSKrEVLTKs_9AI-Cj1KSs3RC-lPqIWRlxD9bZJGmpAXRM82XiVyFJK0H79dsdon0mXP3hGFMsFbDgW8oF8665XIDE_5X7tWe4jdL6dQesSwjyDkxHbWSkIHpnJbrWglpHIlX64fShtHApVnw6BhPIkp3GsrxcZaklWoYAWJbJU_wgaZ4gad" alt="Minimalist luxury penthouse living room in Zurich with oak floors and travertine island" class="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-image-reveal" data-stitch-original-src="e658cae9abc235a7===../../images/prop_penthouse_zurich.jpg">
+              <span class="absolute top-md left-md bg-warm-ivory/95 text-espresso font-body text-label-sm uppercase px-md py-xs rounded-sm">Apartment · For Sale (Demo)</span>
+            </div>
+            <div class="flex flex-col gap-md px-xs">
+              <div class="flex flex-col gap-xs">
+                <h3 class="font-headline text-headline-sm text-espresso">Seefeld Residence IV</h3>
+                <p class="font-body text-body-sm text-espresso/80">Zurich, Switzerland</p>
+                <span class="font-headline text-headline-sm text-espresso tabular-nums pt-xs">CHF 4,200,000</span>
+              </div>
+              <div class="pt-md border-t border-stone flex items-center justify-between gap-md">
+                <span class="font-body text-body-sm text-espresso/80 tabular-nums">3 Bed · 3 Bath · 265 m²</span>
+                <a href="#inquiry-section" class="inline-flex items-center gap-sm font-body text-label-lg uppercase text-espresso group-hover:text-antique-brass-dark transition-colors duration-state-change">
+                  <span>View Property</span>
+                  <span class="inline-flex items-center justify-center w-9 h-9 rounded-full border border-stone-border group-hover:bg-espresso group-hover:text-warm-ivory group-hover:border-espresso transition-colors duration-state-change">
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">north_east</span>
+                  </span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Property 3: Commercial Townhouse (5 cols) -->
+          <article class="lg:col-span-5 group bg-warm-ivory/45 border border-stone hover:border-antique-brass rounded-lg p-md lg:p-lg transition-colors duration-state-change flex flex-col gap-lg">
+            <div class="relative aspect-[4/3] lg:aspect-[5/4] rounded-xl overflow-hidden bg-stone">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCi53gxIf75ncoWRkNEWgqfbiNLUqcIKE_aMMmjWh905Bn_d7beY8ZSlpltGE1sHYr2ezP2iedNnJ0GacXVT84ne9mMwUHyqgkmygLb4AYDEVDm_RBYv4wHYfQC3m1I4mWU0ub-FsWtReiH_H_IxjSRcXB-v8uZIiCkt_IviVhvIhBqq6ld71xgoFvdTqZ1stHN7TW8EdBKryslEm2v4OwVtHmVyCu0tAOmpZOsmQX_V5A4uarGaG4guBxty8h9BQ0" alt="Refined Portland stone commercial gallery and office townhouse in Mayfair, London" class="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-image-reveal" data-stitch-original-src="7ff69790305601f2===../../images/prop_commercial_london.jpg">
+              <span class="absolute top-md left-md bg-warm-ivory/95 text-espresso font-body text-label-sm uppercase px-md py-xs rounded-sm">Commercial · For Lease (Demo)</span>
+            </div>
+            <div class="flex flex-col gap-md px-xs">
+              <div class="flex flex-col gap-xs">
+                <h3 class="font-headline text-headline-sm text-espresso">Mount Street Gallery House</h3>
+                <p class="font-body text-body-sm text-espresso/80">Mayfair, London, United Kingdom</p>
+                <span class="font-headline text-headline-sm text-espresso tabular-nums pt-xs">£28,500 / mo</span>
+              </div>
+              <div class="pt-md border-t border-stone flex items-center justify-between gap-md">
+                <span class="font-body text-body-sm text-espresso/80 tabular-nums">4 Floors · 3 Bath · 510 m²</span>
+                <a href="#inquiry-section" class="inline-flex items-center gap-sm font-body text-label-lg uppercase text-espresso group-hover:text-antique-brass-dark transition-colors duration-state-change">
+                  <span>View Property</span>
+                  <span class="inline-flex items-center justify-center w-9 h-9 rounded-full border border-stone-border group-hover:bg-espresso group-hover:text-warm-ivory group-hover:border-espresso transition-colors duration-state-change">
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">north_east</span>
+                  </span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Property 4: Wide Landscape Estate (7 cols) -->
+          <article class="lg:col-span-7 group bg-warm-ivory/45 border border-stone hover:border-antique-brass rounded-lg p-md lg:p-lg transition-colors duration-state-change flex flex-col gap-lg">
+            <div class="relative aspect-[16/10] rounded-xl overflow-hidden bg-stone">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCnr0lQr4rdDEd26BANqAHKB5Z65HL7MsFw5hJ89EBToNLojxp9-ZMbBfCNk8GxiW68RJdUnR8YUitlTzm04DlR_3TFrA6wqju5xhVgIU6H9U6XkGEk2JSAJww1No6FEqD5q9UvrDYyVz1P1y0yIxD_l5hlp_ukRsAbfwmrIed0hOoaYo7_X3vYD-1OyEJsftxoXtVNJbitowwEXWbZPlq6pZxOZkTFtyHVKlmkohwjkKlQi1JnTZx7todLBUM" alt="Minimalist limestone finca villa in Mallorca with rectangular lap pool" class="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-image-reveal" data-stitch-original-src="3885a780ab43be08===../../images/prop_villa_mallorca.jpg">
+              <span class="absolute top-md left-md bg-warm-ivory/95 text-espresso font-body text-label-sm uppercase px-md py-xs rounded-sm">Villa · For Sale (Demo)</span>
+            </div>
+            <div class="flex flex-col gap-md px-xs">
+              <div class="flex flex-col sm:flex-row sm:items-baseline justify-between gap-sm">
+                <div>
+                  <h3 class="font-headline text-headline-md text-espresso">Finca Sa Serra</h3>
+                  <p class="font-body text-body-sm text-espresso/80">Deià, Mallorca, Spain</p>
+                </div>
+                <span class="font-headline text-headline-sm text-espresso tabular-nums">€5,800,000</span>
+              </div>
+              <div class="pt-md border-t border-stone flex items-center justify-between gap-md">
+                <span class="font-body text-body-sm text-espresso/80 tabular-nums">4 Bed · 5 Bath · 480 m²</span>
+                <a href="#inquiry-section" class="inline-flex items-center gap-sm font-body text-label-lg uppercase text-espresso group-hover:text-antique-brass-dark transition-colors duration-state-change">
+                  <span>View Property</span>
+                  <span class="inline-flex items-center justify-center w-9 h-9 rounded-full border border-stone-border group-hover:bg-espresso group-hover:text-warm-ivory group-hover:border-espresso transition-colors duration-state-change">
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">north_east</span>
+                  </span>
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contrasting Espresso Architectural Benchmarks Band -->
+    <section class="reveal-section max-w-[1360px] mx-auto px-lg lg:px-2xl pt-2xl lg:pt-3xl">
+      <div class="bg-espresso text-warm-ivory rounded-2xl p-xl lg:p-2xl grid grid-cols-2 lg:grid-cols-4 gap-xl">
+        <div class="flex flex-col gap-xs">
+          <span class="font-headline text-display-lg-mobile lg:text-headline-lg text-warm-ivory tabular-nums">€2.4B+</span>
+          <span class="font-body text-label-md uppercase text-antique-brass">Advisory Volume (Demo)</span>
+        </div>
+        <div class="flex flex-col gap-xs">
+          <span class="font-headline text-display-lg-mobile lg:text-headline-lg text-warm-ivory tabular-nums">12</span>
+          <span class="font-body text-label-md uppercase text-antique-brass">International Hubs</span>
+        </div>
+        <div class="flex flex-col gap-xs">
+          <span class="font-headline text-display-lg-mobile lg:text-headline-lg text-warm-ivory tabular-nums">94%</span>
+          <span class="font-body text-label-md uppercase text-antique-brass">Discreet Off-Market</span>
+        </div>
+        <div class="flex flex-col gap-xs">
+          <span class="font-headline text-display-lg-mobile lg:text-headline-lg text-warm-ivory tabular-nums">18 Yrs</span>
+          <span class="font-body text-label-md uppercase text-antique-brass">Architectural Heritage</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Brand Storytelling — Editorial About Spread -->
+    <section id="about-agency" class="reveal-section max-w-[1360px] mx-auto px-lg lg:px-2xl py-2xl lg:py-section">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-2xl lg:gap-3xl items-center">
+        <!-- Layered Architectural Imagery -->
+        <div class="lg:col-span-6 order-2 lg:order-1 relative pb-12">
+          <div class="overflow-hidden rounded-2xl border border-stone shadow-sm lg:mr-12">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAaPyqm59vSSBQT3rONk7ZY82-jPQQMDbrb0WfxjJVmfqnJbSF90gNhhAOUPQSX07auVMwhDziK4PedVRmP0mqdirCHbrjLS3EbSHwfZJBdIcc8YbVgJm29S-PgfTH3A3-o2TiEsOJabGMkZU4IuGLm9z0ZFTOv0KQDc1kB7OMKjPfNUd8kzjB0_TnUxD7zF_Mf2zFE-VBqkzYIPrCPaiML_e5mNI8Qt0fqiBKCHLnsuYgdcHY7--wvMBUKBw" alt="Sculptural travertine staircase with slender antique brass handrail in soft afternoon light" class="w-full aspect-[4/3] object-cover hover:scale-[1.03] transition-transform duration-image-reveal" data-stitch-original-src="ab0018241d4cb60d===../../images/about_architecture.jpg">
+          </div>
+          <div class="hidden sm:block absolute bottom-0 right-0 w-52 lg:w-60 overflow-hidden rounded-xl border-4 border-warm-ivory shadow-lg">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAXUg0D6meCgIsQEXC0QornXcqYx-eYKTHHOQqz6h6L2c-K_OmbAhS53S33D7j1kXDGcC9yQec_uDdP_LdpkT2bJrl68_Gf-FdCHfQ1zrqnOEbVt9ekP6JQntN9Dn2wyNCZdiTQn6w4mbbcJM3M45g8e7nYzdjXJjm4Z9rZcEmq3H91KQC8gyHfrsuSZgPKfl2bRuvemm2sY1MXUijPtGTSPBzqNEPghAvn0NQdDSYhwiEIi_KsF9DKRxY_7EU" alt="Walnut and travertine studio table with sculpted brass lamp and architectural monographs" class="w-full aspect-[3/4] object-cover hover:scale-[1.03] transition-transform duration-image-reveal" data-stitch-original-src="bf319d4e2584cb7f===../../images/about_studio_detail.jpg">
+          </div>
+        </div>
+
+        <div class="lg:col-span-6 order-1 lg:order-2 flex flex-col gap-lg">
+          <span data-design-text-token="label-md" class="font-body text-label-md uppercase text-antique-brass-dark tracking-widest">The Consultancy</span>
+          <h2 data-design-text-token="display-lg" class="font-headline text-headline-lg-mobile lg:text-display-lg text-espresso text-balance">
+            Real estate, considered differently.
+          </h2>
+          <p data-design-text-token="body-lg" class="font-body text-body-lg text-espresso/90 text-pretty">
+            Founded by architects and international property advisors, Atelier Estates bridges aesthetic discernment with rigorous market intelligence. We represent only properties of genuine architectural merit, offering transparent due diligence from initial viewing to cross-border closing.
+          </p>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-espresso/85 text-pretty">
+            Our partners work across Europe and select global hubs, guiding private families, collectors, and commercial principals with clarity and poise.
+          </p>
+          <div class="pt-sm">
+            <a href="#inquiry-section" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-sm bg-espresso text-warm-ivory px-xl py-md rounded-md border border-espresso hover:bg-espresso-deep transition-colors duration-state-change uppercase tracking-widest">
+              <span data-design-text-token="label-lg" class="font-body text-label-lg uppercase">Discover More</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services — Soft Geometry Editorial Grid -->
+    <section id="services" class="reveal-section bg-stone/45 border-y border-stone py-2xl lg:py-section">
+      <div class="max-w-[1360px] mx-auto px-lg lg:px-2xl">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-lg mb-2xl">
+          <div class="flex flex-col gap-sm max-w-2xl">
+            <span data-design-text-token="label-md" class="font-body text-label-md uppercase text-antique-brass-dark tracking-widest">Advisory Disciplines</span>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-espresso text-balance">Tailored representation across every asset class.</h2>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-lg">
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="group bg-pure-white border border-stone hover:border-antique-brass rounded-lg p-xl flex flex-col justify-between gap-lg transition-colors duration-state-change">
+            <div class="flex flex-col gap-md">
+              <span class="inline-flex items-center justify-center w-11 h-11 rounded-md bg-warm-ivory text-antique-brass-dark">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">villa</span>
+              </span>
+              <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-espresso">Residential Sales</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-muted-taupe text-pretty">Discreet acquisition and sale of architectural residences, penthouses, and historic townhouses.</p>
+            </div>
+            <a href="#inquiry-section" class="inline-flex items-center gap-xs font-body text-label-lg uppercase text-espresso group-hover:text-antique-brass-dark transition-colors duration-state-change">
+              <span>Inquire</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+            </a>
+          </article>
+
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="group bg-pure-white border border-stone hover:border-antique-brass rounded-lg p-xl flex flex-col justify-between gap-lg transition-colors duration-state-change">
+            <div class="flex flex-col gap-md">
+              <span class="inline-flex items-center justify-center w-11 h-11 rounded-md bg-warm-ivory text-antique-brass-dark">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">key_vertical</span>
+              </span>
+              <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-espresso">Property Rentals</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-muted-taupe text-pretty">Curated long-term leases and seasonal residences for diplomatic, executive, and private stays.</p>
+            </div>
+            <a href="#inquiry-section" class="inline-flex items-center gap-xs font-body text-label-lg uppercase text-espresso group-hover:text-antique-brass-dark transition-colors duration-state-change">
+              <span>Inquire</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+            </a>
+          </article>
+
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="group bg-pure-white border border-stone hover:border-antique-brass rounded-lg p-xl flex flex-col justify-between gap-lg transition-colors duration-state-change">
+            <div class="flex flex-col gap-md">
+              <span class="inline-flex items-center justify-center w-11 h-11 rounded-md bg-warm-ivory text-antique-brass-dark">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">architecture</span>
+              </span>
+              <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-espresso">Luxury Real Estate</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-muted-taupe text-pretty">Private access to trophy estates, coastal compounds, and architect-designed sanctuaries.</p>
+            </div>
+            <a href="#inquiry-section" class="inline-flex items-center gap-xs font-body text-label-lg uppercase text-espresso group-hover:text-antique-brass-dark transition-colors duration-state-change">
+              <span>Inquire</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+            </a>
+          </article>
+
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="group bg-pure-white border border-stone hover:border-antique-brass rounded-lg p-xl flex flex-col justify-between gap-lg transition-colors duration-state-change">
+            <div class="flex flex-col gap-md">
+              <span class="inline-flex items-center justify-center w-11 h-11 rounded-md bg-warm-ivory text-antique-brass-dark">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">corporate_fare</span>
+              </span>
+              <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-espresso">Commercial Properties</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-muted-taupe text-pretty">Boutique headquarters, flagship retail townhouses, and cultural hospitality spaces.</p>
+            </div>
+            <a href="#inquiry-section" class="inline-flex items-center gap-xs font-body text-label-lg uppercase text-espresso group-hover:text-antique-brass-dark transition-colors duration-state-change">
+              <span>Inquire</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+            </a>
+          </article>
+
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="group bg-pure-white border border-stone hover:border-antique-brass rounded-lg p-xl flex flex-col justify-between gap-lg transition-colors duration-state-change">
+            <div class="flex flex-col gap-md">
+              <span class="inline-flex items-center justify-center w-11 h-11 rounded-md bg-warm-ivory text-antique-brass-dark">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">landscape</span>
+              </span>
+              <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-espresso">Land &amp; Plots</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-muted-taupe text-pretty">Exceptional coastal, alpine, and vineyard parcels with feasibility and zoning guidance.</p>
+            </div>
+            <a href="#inquiry-section" class="inline-flex items-center gap-xs font-body text-label-lg uppercase text-espresso group-hover:text-antique-brass-dark transition-colors duration-state-change">
+              <span>Inquire</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+            </a>
+          </article>
+
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="group bg-pure-white border border-stone hover:border-antique-brass rounded-lg p-xl flex flex-col justify-between gap-lg transition-colors duration-state-change">
+            <div class="flex flex-col gap-md">
+              <span class="inline-flex items-center justify-center w-11 h-11 rounded-md bg-warm-ivory text-antique-brass-dark">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">account_balance</span>
+              </span>
+              <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-espresso">Property Investment Consultancy</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-muted-taupe text-pretty">Portfolio structuring, yield analysis, and cross-border acquisition strategy for family offices.</p>
+            </div>
+            <a href="#inquiry-section" class="inline-flex items-center gap-xs font-body text-label-lg uppercase text-espresso group-hover:text-antique-brass-dark transition-colors duration-state-change">
+              <span>Inquire</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Immersive Destinations Showcase with Text Overlays -->
+    <section id="destinations" class="reveal-section max-w-[1360px] mx-auto px-lg lg:px-2xl py-2xl lg:py-section">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-lg mb-2xl">
+        <div class="flex flex-col gap-sm">
+          <span data-design-text-token="label-md" class="font-body text-label-md uppercase text-antique-brass-dark tracking-widest">Destinations · Placeholder Counts</span>
+          <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-espresso text-balance">Places of enduring character.</h2>
+        </div>
+        <p data-design-text-token="body-sm" class="font-body text-body-sm text-espresso/80 max-w-sm">
+          Representative markets and placeholder inventory counts shown until live listings are connected.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-lg items-start">
+        <a href="#featured-properties" class="group relative overflow-hidden rounded-xl border border-stone aspect-[3/4] block">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrDOAEE47bmvZsCyH08Js1-H2IKHayOpsRvtTR3euWUvLWVvZAT_d0VK9__MiZ7YUgJmYINaxAzP95RbmL16CXbW2FWieZ_EAhg9hOmYQgUBhA9tFfltuA3NuUShvY33ohBieIZfGArbIrvO7fALv1-TBMWO0fjuXjzbyMr8sa_tXk1T_CybCRlXlZjuvzhzdWRAEJFB-teU2mqv4BA5uNmlBtSCnvS3g_31aa7cuJW_Y1HVMk0" alt="Lisbon limestone facades in morning light" class="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-image-reveal" data-stitch-original-src="574939f52362df09===../../images/dest_lisbon.jpg">
+          <div class="absolute inset-0 bg-gradient-to-t from-espresso-deep/90 via-espresso-deep/45 to-transparent"></div>
+          <div class="absolute bottom-0 left-0 right-0 p-lg flex items-center justify-between">
+            <div>
+              <h3 class="font-headline text-headline-sm text-warm-ivory">Lisbon</h3>
+              <span class="font-body text-label-sm uppercase text-warm-ivory/90 tabular-nums">14 Demo Listings</span>
+            </div>
+            <span class="inline-flex items-center justify-center w-9 h-9 rounded-full border border-warm-ivory/40 text-warm-ivory group-hover:bg-warm-ivory group-hover:text-espresso transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">north_east</span>
+            </span>
+          </div>
+        </a>
+
+        <a href="#featured-properties" class="group relative overflow-hidden rounded-xl border border-stone aspect-[3/4] block lg:mt-xl">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrBt6dOJwdM9ZH7jMpynn95JbdXESIy3UoM8shdhEWdPkmeUEq5ZsdETKAfmQKq_7npDDbYwNQG39PheQoyCRK7xwLcYpSV1Tkm610HYo7i-OMrMw-cQMBed2AcL5gzjREblXuDGjnoUPV_ucYAsrZy3XfKvCACxLn3KYA2KRfG5G0qW75p7NGr9lxL572DkqmC4ofPdJ1cyv3yo0NfyrXZEnwRxOAajgUE6nf3HvzD_g0DMknknsI5x" alt="Lake Como shoreline with historic stone villas" class="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-image-reveal" data-stitch-original-src="3b95d0d370920376===../../images/dest_lake_como.jpg">
+          <div class="absolute inset-0 bg-gradient-to-t from-espresso-deep/90 via-espresso-deep/45 to-transparent"></div>
+          <div class="absolute bottom-0 left-0 right-0 p-lg flex items-center justify-between">
+            <div>
+              <h3 class="font-headline text-headline-sm text-warm-ivory">Lake Como</h3>
+              <span class="font-body text-label-sm uppercase text-warm-ivory/90 tabular-nums">9 Demo Listings</span>
+            </div>
+            <span class="inline-flex items-center justify-center w-9 h-9 rounded-full border border-warm-ivory/40 text-warm-ivory group-hover:bg-warm-ivory group-hover:text-espresso transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">north_east</span>
+            </span>
+          </div>
+        </a>
+
+        <a href="#featured-properties" class="group relative overflow-hidden rounded-xl border border-stone aspect-[3/4] block">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrBvN8_iVqUuReaOPc6mbM7QKhnHnU1_dEkQ3vtZqbjvZ9ct2tlCfRh5uLSGawuiuJv6clNz_Uu0wpKjeClY4_epamO00XUKd8IgL5lrqPWS7uPTWilKlDQgJvj7XxUo3kxatHJsXEQjjmUFG_QWTnDXsMlAbQ04IVW006oK7v5YCS6il3-IwmHpMTQOKgxXeXXSzze2_UqvmD__uetuoyiOXbGGEsdVWNQVPk-oppzBO0s857o" alt="Zurich riverfront architecture in crisp morning light" class="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-image-reveal" data-stitch-original-src="5d4a8839e14c0c01===../../images/dest_zurich.jpg">
+          <div class="absolute inset-0 bg-gradient-to-t from-espresso-deep/90 via-espresso-deep/45 to-transparent"></div>
+          <div class="absolute bottom-0 left-0 right-0 p-lg flex items-center justify-between">
+            <div>
+              <h3 class="font-headline text-headline-sm text-warm-ivory">Zurich</h3>
+              <span class="font-body text-label-sm uppercase text-warm-ivory/90 tabular-nums">11 Demo Listings</span>
+            </div>
+            <span class="inline-flex items-center justify-center w-9 h-9 rounded-full border border-warm-ivory/40 text-warm-ivory group-hover:bg-warm-ivory group-hover:text-espresso transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">north_east</span>
+            </span>
+          </div>
+        </a>
+
+        <a href="#featured-properties" class="group relative overflow-hidden rounded-xl border border-stone aspect-[3/4] block lg:mt-xl">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrALPWhUvQtWxPaKf9uxjFyshTsQpDtkiCypz7pBk7sUZWlpdsZDENeEpvbLD5UAaQUvefGS02TOfC2tub4PvCID9w_zjku42tF0BPNxKN3ZW21UNiUmXw1e9pd5nULxUgXLt95B2wyYB_cQNFh7nnt-o8xSuqn9JN9bUzJxqazbLwTJieQ6owGAxKaVpvg4anaZBObVOr0g2qr7Cd-cG89MwvcF15jx7ElMZt1Tc77_jUYj-5DukQ" alt="Mallorca limestone coastline at golden hour" class="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-image-reveal" data-stitch-original-src="d1578eacded46316===../../images/dest_mallorca.jpg">
+          <div class="absolute inset-0 bg-gradient-to-t from-espresso-deep/90 via-espresso-deep/45 to-transparent"></div>
+          <div class="absolute bottom-0 left-0 right-0 p-lg flex items-center justify-between">
+            <div>
+              <h3 class="font-headline text-headline-sm text-warm-ivory">Mallorca</h3>
+              <span class="font-body text-label-sm uppercase text-warm-ivory/90 tabular-nums">18 Demo Listings</span>
+            </div>
+            <span class="inline-flex items-center justify-center w-9 h-9 rounded-full border border-warm-ivory/40 text-warm-ivory group-hover:bg-warm-ivory group-hover:text-espresso transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">north_east</span>
+            </span>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <!-- Testimonials (Demo Reviews with Restrained Controls) -->
+    <section id="testimonials" class="reveal-section bg-pure-white border-t border-stone py-2xl lg:py-section">
+      <div class="max-w-[1360px] mx-auto px-lg lg:px-2xl">
+        <div class="bg-warm-ivory/60 border border-stone rounded-2xl p-xl lg:p-3xl grid grid-cols-1 lg:grid-cols-12 gap-xl items-end">
+          <div class="lg:col-span-9 flex flex-col gap-lg">
+            <span data-design-text-token="label-md" class="font-body text-label-md uppercase text-antique-brass-dark tracking-widest">Client Perspectives · Demo Testimonials</span>
+            <blockquote id="testimonial-quote" class="font-headline text-headline-md-mobile lg:text-headline-lg text-espresso text-pretty transition-opacity duration-surface-enter">
+              “Atelier Estates understood the architectural light and quiet proportion we were searching for before we could articulate it ourselves. Every viewing felt considered.”
+            </blockquote>
+            <div class="flex flex-wrap items-center gap-md pt-sm">
+              <span id="testimonial-author" class="font-body text-title-md text-espresso">Henrik &amp; Sofia Lindholm</span>
+              <span class="text-stone-border">·</span>
+              <span id="testimonial-context" class="font-body text-body-sm text-espresso/80">Private Residence Acquisition, Zurich (Demo)</span>
+            </div>
+          </div>
+
+          <div class="lg:col-span-3 flex lg:justify-end items-center gap-md">
+            <button id="prev-testimonial" type="button" aria-label="Previous testimonial" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" class="inline-flex items-center justify-center w-11 h-11 rounded-full border border-stone-border bg-pure-white text-espresso hover:border-espresso hover:bg-espresso hover:text-warm-ivory transition-colors duration-state-change cursor-pointer">
+              <span class="material-symbols-outlined text-title-md">arrow_back</span>
+            </button>
+            <button id="next-testimonial" type="button" aria-label="Next testimonial" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" class="inline-flex items-center justify-center w-11 h-11 rounded-full border border-stone-border bg-pure-white text-espresso hover:border-espresso hover:bg-espresso hover:text-warm-ivory transition-colors duration-state-change cursor-pointer">
+              <span class="material-symbols-outlined text-title-md">arrow_forward</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Inquiry Section (Contrasting Espresso Background) -->
+    <section id="inquiry-section" class="bg-espresso text-warm-ivory py-2xl lg:py-section">
+      <div class="max-w-[1360px] mx-auto px-lg lg:px-2xl">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-xl lg:gap-3xl items-start">
+          <div class="lg:col-span-5 flex flex-col justify-between gap-xl">
+            <div class="flex flex-col gap-lg">
+              <span data-design-text-token="label-md" class="font-body text-label-md uppercase text-antique-brass tracking-widest">Private Advisory</span>
+              <h2 data-design-text-token="display-lg" class="font-headline text-display-lg-mobile lg:text-display-lg text-warm-ivory text-balance">
+                Your next chapter starts somewhere.
+              </h2>
+              <p data-design-text-token="body-lg" class="font-body text-body-lg text-warm-ivory/85 text-pretty">
+                Tell us what you&#39;re looking for. We&#39;ll help you find the right space.
+              </p>
+            </div>
+
+            <div class="pt-xl border-t border-warm-ivory/20 flex flex-col gap-md">
+              <span class="font-body text-label-md uppercase text-antique-brass">Direct Concierge</span>
+              <a href="https://wa.me/41440000000" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-sm bg-transparent text-warm-ivory px-lg py-md rounded-md border border-antique-brass hover:bg-antique-brass hover:text-espresso-deep transition-colors duration-state-change uppercase tracking-widest self-start">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">chat</span>
+                <span data-design-text-token="label-lg" class="font-body text-label-lg uppercase">Inquire via WhatsApp</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="lg:col-span-7">
+            <form id="inquiry-form" class="grid grid-cols-1 sm:grid-cols-2 gap-lg bg-espresso-deep/70 border border-warm-ivory/15 rounded-xl p-lg lg:p-2xl">
+              <label class="flex flex-col gap-xs">
+                <span class="font-body text-label-md uppercase text-warm-ivory/85">Name</span>
+                <input type="text" required placeholder="Your full name" class="w-full bg-espresso border border-warm-ivory/25 rounded-md px-md py-sm font-body text-body-md text-warm-ivory placeholder:text-warm-ivory/50 focus:border-antique-brass focus:ring-1 focus:ring-antique-brass focus:outline-none">
+              </label>
+
+              <label class="flex flex-col gap-xs">
+                <span class="font-body text-label-md uppercase text-warm-ivory/85">Email</span>
+                <input type="email" required placeholder="name@domain.com" class="w-full bg-espresso border border-warm-ivory/25 rounded-md px-md py-sm font-body text-body-md text-warm-ivory placeholder:text-warm-ivory/50 focus:border-antique-brass focus:ring-1 focus:ring-antique-brass focus:outline-none">
+              </label>
+
+              <label class="flex flex-col gap-xs">
+                <span class="font-body text-label-md uppercase text-warm-ivory/85">Phone</span>
+                <input type="tel" placeholder="+41 44 000 00 00" class="w-full bg-espresso border border-warm-ivory/25 rounded-md px-md py-sm font-body text-body-md text-warm-ivory placeholder:text-warm-ivory/50 focus:border-antique-brass focus:ring-1 focus:ring-antique-brass focus:outline-none">
+              </label>
+
+              <label class="flex flex-col gap-xs">
+                <span class="font-body text-label-md uppercase text-warm-ivory/85">Interested in</span>
+                <select class="w-full bg-espresso border border-warm-ivory/25 rounded-md px-md py-sm font-body text-body-md text-warm-ivory focus:border-antique-brass focus:ring-1 focus:ring-antique-brass focus:outline-none">
+                  <option value="buy">Acquiring a Property</option>
+                  <option value="rent">Luxury Rental</option>
+                  <option value="commercial">Commercial Space</option>
+                  <option value="investment">Investment Consultancy</option>
+                  <option value="sell">Selling / Representation</option>
+                </select>
+              </label>
+
+              <label class="sm:col-span-2 flex flex-col gap-xs">
+                <span class="font-body text-label-md uppercase text-warm-ivory/85">Preferred location</span>
+                <input type="text" placeholder="e.g. Lake Como, Lisbon, Zurich, Mallorca" class="w-full bg-espresso border border-warm-ivory/25 rounded-md px-md py-sm font-body text-body-md text-warm-ivory placeholder:text-warm-ivory/50 focus:border-antique-brass focus:ring-1 focus:ring-antique-brass focus:outline-none">
+              </label>
+
+              <label class="sm:col-span-2 flex flex-col gap-xs">
+                <span class="font-body text-label-md uppercase text-warm-ivory/85">Message</span>
+                <textarea rows="4" placeholder="Share your timeline, architectural preferences, or specific properties of interest..." class="w-full bg-espresso border border-warm-ivory/25 rounded-md px-md py-sm font-body text-body-md text-warm-ivory placeholder:text-warm-ivory/50 focus:border-antique-brass focus:ring-1 focus:ring-antique-brass focus:outline-none"></textarea>
+              </label>
+
+              <div class="sm:col-span-2 flex flex-wrap items-center justify-between gap-md pt-sm">
+                <button type="submit" class="inline-flex items-center justify-center bg-warm-ivory text-espresso px-xl py-md rounded-md border border-warm-ivory hover:bg-antique-brass hover:border-antique-brass hover:text-espresso-deep transition-colors duration-state-change uppercase tracking-widest cursor-pointer">
+                  <span class="font-body text-label-lg uppercase">Submit Inquiry</span>
+                </button>
+                <span id="inquiry-feedback" class="font-body text-body-sm text-antique-brass" hidden>Thank you. An advisor will respond shortly.</span>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-warm-ivory border-t border-stone py-2xl">
+    <div class="max-w-[1360px] mx-auto px-lg lg:px-2xl">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-xl pb-2xl border-b border-stone">
+        <div class="lg:col-span-4 flex flex-col gap-md">
+          <div class="flex items-center gap-md">
+            <span class="inline-flex items-center justify-center w-9 h-9 rounded-md border border-espresso font-headline text-title-lg text-espresso">AE</span>
+            <span class="font-body text-label-lg uppercase tracking-widest text-espresso">ATELIER E S T A T E S</span>
+          </div>
+          <p class="font-body text-body-sm text-espresso/85 max-w-sm text-pretty">
+            An international real estate consultancy dedicated to architectural residences, estates, and commercial landmarks.
+          </p>
+        </div>
+
+        <div class="lg:col-span-2 flex flex-col gap-sm">
+          <span class="font-body text-label-md uppercase text-antique-brass-dark">Navigation</span>
+          <a href="#hero" class="font-body text-body-sm text-espresso hover:text-antique-brass-dark">Home</a>
+          <a href="#featured-properties" class="font-body text-body-sm text-espresso hover:text-antique-brass-dark">Properties</a>
+          <a href="#about-agency" class="font-body text-body-sm text-espresso hover:text-antique-brass-dark">About</a>
+          <a href="#services" class="font-body text-body-sm text-espresso hover:text-antique-brass-dark">Services</a>
+          <a href="#inquiry-section" class="font-body text-body-sm text-espresso hover:text-antique-brass-dark">Contact Us</a>
+        </div>
+
+        <div class="lg:col-span-3 flex flex-col gap-sm">
+          <span class="font-body text-label-md uppercase text-antique-brass-dark">Categories</span>
+          <a href="#property-search" class="font-body text-body-sm text-espresso hover:text-antique-brass-dark">Residential Sales</a>
+          <a href="#property-search" class="font-body text-body-sm text-espresso hover:text-antique-brass-dark">Property Rentals</a>
+          <a href="#property-search" class="font-body text-body-sm text-espresso hover:text-antique-brass-dark">Luxury Estates &amp; Villas</a>
+          <a href="#property-search" class="font-body text-body-sm text-espresso hover:text-antique-brass-dark">Commercial Properties</a>
+          <a href="#property-search" class="font-body text-body-sm text-espresso hover:text-antique-brass-dark">Land &amp; Plots</a>
+        </div>
+
+        <div class="lg:col-span-3 flex flex-col gap-sm">
+          <span class="font-body text-label-md uppercase text-antique-brass-dark">Contact (Placeholder)</span>
+          <span class="font-body text-body-sm text-espresso">advisory@atelierestates.example</span>
+          <span class="font-body text-body-sm text-espresso tabular-nums">+41 44 000 00 00</span>
+          <span class="font-body text-body-sm text-espresso/80">Talstrasse 82, 8001 Zurich</span>
+          <div class="flex items-center gap-md pt-xs">
+            <a href="#inquiry-section" class="font-body text-label-md uppercase text-espresso hover:text-antique-brass-dark">Instagram</a>
+            <a href="#inquiry-section" class="font-body text-label-md uppercase text-espresso hover:text-antique-brass-dark">LinkedIn</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="pt-lg flex flex-col sm:flex-row items-center justify-between gap-md">
+        <span class="font-body text-body-sm text-espresso/80">© 2026 Atelier Estates. Demo presentation.</span>
+        <div class="flex items-center gap-lg">
+          <a href="#inquiry-section" class="font-body text-body-sm text-espresso/80 hover:text-espresso">Privacy Policy</a>
+          <a href="#inquiry-section" class="font-body text-body-sm text-espresso/80 hover:text-espresso">Terms &amp; Conditions</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var navBar = document.getElementById('site-nav-bar');
+      var menuBtn = document.getElementById('mobile-menu-btn');
+      var drawer = document.getElementById('mobile-nav-drawer');
+
+      function updateHeader() {
+        if (!navBar) return;
+        if (window.scrollY > 40) {
+          navBar.classList.remove('bg-espresso-deep/80', 'text-warm-ivory', 'border-warm-ivory/15');
+          navBar.classList.add('bg-warm-ivory/95', 'text-espresso', 'border-stone');
+        } else {
+          navBar.classList.add('bg-espresso-deep/80', 'text-warm-ivory', 'border-warm-ivory/15');
+          navBar.classList.remove('bg-warm-ivory/95', 'text-espresso', 'border-stone');
+        }
+      }
+      window.addEventListener('scroll', updateHeader, { passive: true });
+      updateHeader();
+
+      if (menuBtn && drawer) {
+        menuBtn.addEventListener('click', function () {
+          drawer.hidden = !drawer.hidden;
+        });
+      }
+
+      var tabs = document.querySelectorAll('.search-tab');
+      var searchStatus = document.getElementById('search-status-label');
+      tabs.forEach(function (tab) {
+        tab.addEventListener('click', function () {
+          tabs.forEach(function (t) {
+            t.setAttribute('aria-selected', 'false');
+            t.classList.remove('bg-espresso', 'text-warm-ivory');
+            t.classList.add('bg-warm-ivory', 'text-espresso');
+          });
+          tab.setAttribute('aria-selected', 'true');
+          tab.classList.add('bg-espresso', 'text-warm-ivory');
+          tab.classList.remove('bg-warm-ivory', 'text-espresso');
+          if (searchStatus) {
+            var mode = tab.getAttribute('data-search-tab');
+            searchStatus.textContent = mode === 'rent'
+              ? 'Curated seasonal & long-term residences'
+              : mode === 'commercial'
+                ? 'Architectural flagship & gallery spaces'
+                : 'Curated residential & estate acquisitions';
+          }
+        });
+      });
+
+      var heroSearchForm = document.getElementById('hero-search-form');
+      if (heroSearchForm && searchStatus) {
+        heroSearchForm.addEventListener('submit', function (e) {
+          e.preventDefault();
+          var loc = document.getElementById('search-location').value.trim();
+          searchStatus.textContent = loc
+            ? 'Showing curated demo matches near "' + loc + '" below'
+            : 'Showing 4 curated demo properties below';
+          var target = document.getElementById('featured-properties');
+          if (target) target.scrollIntoView({ behavior: 'smooth' });
+        });
+      }
+
+      var testimonials = [
+        {
+          quote: '“Atelier Estates understood the architectural light and quiet proportion we were searching for before we could articulate it ourselves. Every viewing felt considered.”',
+          author: 'Henrik & Sofia Lindholm',
+          context: 'Private Residence Acquisition, Zurich (Demo)'
+        },
+        {
+          quote: '“Their cross-border due diligence and calm discretion turned a complex Lake Como estate transfer into an effortless, transparent process.”',
+          author: 'Marcello Vance',
+          context: 'Villa Acquisition, Lombardy (Demo)'
+        },
+        {
+          quote: '“Rather than showing us volume, they showed us three remarkable spaces in Lisbon—one of which became our European studio headquarters.”',
+          author: 'Claire & Tomas Ferreira',
+          context: 'Commercial Acquisition, Lisbon (Demo)'
+        }
+      ];
+      var idx = 0;
+      var qEl = document.getElementById('testimonial-quote');
+      var aEl = document.getElementById('testimonial-author');
+      var cEl = document.getElementById('testimonial-context');
+      document.getElementById('prev-testimonial').addEventListener('click', function () {
+        idx = (idx - 1 + testimonials.length) % testimonials.length;
+        qEl.textContent = testimonials[idx].quote;
+        aEl.textContent = testimonials[idx].author;
+        cEl.textContent = testimonials[idx].context;
+      });
+      document.getElementById('next-testimonial').addEventListener('click', function () {
+        idx = (idx + 1) % testimonials.length;
+        qEl.textContent = testimonials[idx].quote;
+        aEl.textContent = testimonials[idx].author;
+        cEl.textContent = testimonials[idx].context;
+      });
+
+      var inquiryForm = document.getElementById('inquiry-form');
+      var feedback = document.getElementById('inquiry-feedback');
+      if (inquiryForm && feedback) {
+        inquiryForm.addEventListener('submit', function (e) {
+          e.preventDefault();
+          feedback.hidden = false;
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>

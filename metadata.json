@@ -1,0 +1,8 @@
+{
+  "name": "Atelier Estates",
+  "description": "An international architectural real estate consultancy showcasing curated residences, villas, and commercial landmarks.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
