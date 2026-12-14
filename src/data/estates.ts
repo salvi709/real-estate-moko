@@ -1,3 +1,10 @@
+import heroVillaImg from '../assets/images/hero_villa_dusk_1797240428563.jpg';
+import lisbonCourtyardImg from '../assets/images/lisbon_limestone_courtyard_1797240432025.jpg';
+import mallorcaFincaImg from '../assets/images/mallorca_finca_estate_1797240430837.jpg';
+import mayfairGalleryImg from '../assets/images/mayfair_gallery_house_1797240429496.jpg';
+import penthouseZurichImg from '../assets/images/penthouse_zurich_interior_1797240430157.jpg';
+import villaComoImg from '../assets/images/villa_como_golden_1797240428845.jpg';
+
 export type SearchCategory = 'buy' | 'rent' | 'commercial';
 export type PropertyType = 'villa' | 'apartment' | 'commercial' | 'land';
 export type BudgetBand = 'any' | '1-3' | '3-7' | '7+';
@@ -40,6 +47,7 @@ export interface DestinationItem {
 
 export interface ServiceDiscipline {
   id: string;
+  indexLabel: string;
   icon: string;
   title: string;
   description: string;
@@ -55,24 +63,24 @@ export interface TestimonialItem {
 
 export const EDITORIAL_IMAGES = {
   heroVilla: {
-    url: 'https://lh3.googleusercontent.com/aida/ALJJyrDpyAXF_3UIdNiDWU-R3uM0ZC6jAsNbx6HkfdxZweibFGWpVdkAs3Cu5PFGQHBw3_z-2_o6TWq_jmglK4Qo13SIqztztnl8yIdp9XBZfiRyiA11HWL8BRiAq5pZMRnxgLx7yafuuijSKqUm6ZCY0jZrHsJvv7EirpEsNssMKSKF6V2-hRyW8ox0GUe9Wd-RmCbZWFqP7UqV2SzkLM08z008jD7n6_gxMzntjo8AwzjA8r6hVA',
+    url: heroVillaImg,
     alt: 'Contemporary luxury villa crafted from warm limestone and dark timber with infinity pool at dusk',
   },
   editorialIntro: {
-    url: 'https://lh3.googleusercontent.com/aida/ALJJyrCdR960sFAQ0kN1izPDoTzjhw66E4uR6uRzN_XRK3j8rqCx7vPq0Chg5lWfVh6zNhLRjk7ZKUP9kV2RdT_Vm_XCFtE6HzIX1Uux1mcMjkCF01oqgprc1NxuqtPywgH-GsvVj8sS_qRwEmTkYiINpnc78GkJtEhS6tNPkn_FWHs4HlN2MPc8N7MkXLVuUOuOPE3SLdYSbbT3tYdCYd9qyTWar2_HmxyGkLo06eZngDDBNKFyvZXbYZk6uQ',
+    url: penthouseZurichImg,
     alt: 'Sunlit minimalist living room with sculpted travertine fireplace and tall oak-framed windows',
   },
   editorialCourtyard: {
-    url: 'https://lh3.googleusercontent.com/aida/ALJJyrA4QpUD3qicwVdgb0Mo0xs8lW3PdoYTTUrQlIbsoAsbTxDd-mxXezihOH942DK6QqB4auSf_WUj5QAuujzSfizLMrhFnxRsbA6I3vDkgvuJCRijpq433vNlV9HJMBJ6p072Z_IM7q2jwxl3Ha-FRQqWgCun2hcVks6y92lXlAl64YGBoOe_ejAsaZAVBKhcN-haVZbvlHxyohekwl_i2O5uGnbuRD0NzuxYvvgG-_t1qcGMctlTfbkqhMlG450',
+    url: lisbonCourtyardImg,
     alt: 'Sunlit Mediterranean limestone courtyard with soft architectural archway',
   },
   aboutArchitecture: {
-    url: 'https://lh3.googleusercontent.com/aida/ALJJyrAaPyqm59vSSBQT3rONk7ZY82-jPQQMDbrb0WfxjJVmfqnJbSF90gNhhAOUPQSX07auVMwhDziK4PedVRmP0mqdirCHbrjLS3EbSHwfZJBdIcc8YbVgJm29S-PgfTH3A3-o2TiEsOJabGMkZU4IuGLm9z0ZFTOv0KQDc1kB7OMKjPfNUd8kzjB0_TnUxD7zF_Mf2zFE-VBqkzYIPrCPaiML_e5mNI8Qt0fqiBKCHLnsuYgdcHY7--wvMBUKBw',
-    alt: 'Sculptural travertine staircase with slender antique brass handrail in soft afternoon light',
+    url: mayfairGalleryImg,
+    alt: 'Restored Portland stone townhouse and architectural gallery in twilight illumination',
   },
   aboutStudioDetail: {
-    url: 'https://lh3.googleusercontent.com/aida/ALJJyrAXUg0D6meCgIsQEXC0QornXcqYx-eYKTHHOQqz6h6L2c-K_OmbAhS53S33D7j1kXDGcC9yQec_uDdP_LdpkT2bJrl68_Gf-FdCHfQ1zrqnOEbVt9ekP6JQntN9Dn2wyNCZdiTQn6w4mbbcJM3M45g8e7nYzdjXJjm4Z9rZcEmq3H91KQC8gyHfrsuSZgPKfl2bRuvemm2sY1MXUijPtGTSPBzqNEPghAvn0NQdDSYhwiEIi_KsF9DKRxY_7EU',
-    alt: 'Walnut and travertine studio table with sculpted brass lamp and architectural monographs',
+    url: villaComoImg,
+    alt: 'Terraced Mediterranean limestone villa overlooking serene alpine lake waters at golden hour',
   },
 };
 
@@ -103,8 +111,7 @@ export const PROPERTY_LISTINGS: PropertyListing[] = [
       'Geothermal radiant climate control and acoustic glazing',
       'Separate guest pavilion with private garden terrace',
     ],
-    imageUrl:
-      'https://lh3.googleusercontent.com/aida/ALJJyrBAS39M-vxqDDdabGtqELgn4N5Xt1PGQBJdt0bHGCw2bN1MV1UoSrYA9M6K4SXozcGdIQUieVCOadPI7vn2_BerieIE6wHNxYJ2mU9rdSpgrESy0hlIDqkF27Ydtn0Qrl5NzxbmcpEnSDoSBkA8sguA_417gCoSg6DbsoDlPL4_dhF5A6rMdFsCaUspVvM3PUQ40_uVQKOYG94z91-OPeDmahE2CFpl31JWUktwRUo6jCxnBGrdjhio',
+    imageUrl: villaComoImg,
     imageAlt: 'Contemporary limestone villa overlooking Lake Como at golden hour',
     featured: true,
     gridSpan: 'wide',
@@ -132,11 +139,10 @@ export const PROPERTY_LISTINGS: PropertyListing[] = [
     highlights: [
       'Direct private elevator arrival into gallery foyer',
       'Wrap-around south-west terrace facing the Glarus Alps',
-      'Bespoke Poggenpohl kitchen in honed Pietra Grey',
+      'Bespoke kitchen in honed travertine and oak cabinetry',
       'Two underground EV-equipped garage bays and wine vault',
     ],
-    imageUrl:
-      'https://lh3.googleusercontent.com/aida/ALJJyrD-R9VYHwi0buH90hBgWlC5Kr-Ao0WD828z15mTwwRoa23LnMFEXQKArKpkU5M-zzP0lhPb7-SMRzSKrEVLTKs_9AI-Cj1KSs3RC-lPqIWRlxD9bZJGmpAXRM82XiVyFJK0H79dsdon0mXP3hGFMsFbDgW8oF8665XIDE_5X7tWe4jdL6dQesSwjyDkxHbWSkIHpnJbrWglpHIlX64fShtHApVnw6BhPIkp3GsrxcZaklWoYAWJbJU_wgaZ4gad',
+    imageUrl: penthouseZurichImg,
     imageAlt: 'Minimalist luxury penthouse living room in Zurich with oak floors and travertine island',
     featured: true,
     gridSpan: 'narrow',
@@ -167,8 +173,7 @@ export const PROPERTY_LISTINGS: PropertyListing[] = [
       'Boardroom suite and library overlooking Mount Street',
       'Passenger lift connecting basement archive to third floor',
     ],
-    imageUrl:
-      'https://lh3.googleusercontent.com/aida/ALJJyrCi53gxIf75ncoWRkNEWgqfbiNLUqcIKE_aMMmjWh905Bn_d7beY8ZSlpltGE1sHYr2ezP2iedNnJ0GacXVT84ne9mMwUHyqgkmygLb4AYDEVDm_RBYv4wHYfQC3m1I4mWU0ub-FsWtReiH_H_IxjSRcXB-v8uZIiCkt_IviVhvIhBqq6ld71xgoFvdTqZ1stHN7TW8EdBKryslEm2v4OwVtHmVyCu0tAOmpZOsmQX_V5A4uarGaG4guBxty8h9BQ0',
+    imageUrl: mayfairGalleryImg,
     imageAlt: 'Refined Portland stone commercial gallery and office townhouse in Mayfair, London',
     featured: true,
     gridSpan: 'narrow',
@@ -194,13 +199,12 @@ export const PROPERTY_LISTINGS: PropertyListing[] = [
     description:
       'Set across 3.4 hectares of ancient Tramuntana stone terraces, Finca Sa Serra frames sea and mountain horizons through recessed lime-plaster loggias.',
     highlights: [
-      'Dry-stone restored agricultural terraces and citrus grove',
+      'Dry-stone restored agricultural terraces and olive grove',
       '20-meter saltwater lap pool clad in local Santanyí stone',
       'Shaded summer dining pergola and outdoor stone hearth',
       'Off-grid solar array paired with cistern water recovery',
     ],
-    imageUrl:
-      'https://lh3.googleusercontent.com/aida/ALJJyrCnr0lQr4rdDEd26BANqAHKB5Z65HL7MsFw5hJ89EBToNLojxp9-ZMbBfCNk8GxiW68RJdUnR8YUitlTzm04DlR_3TFrA6wqju5xhVgIU6H9U6XkGEk2JSAJww1No6FEqD5q9UvrDYyVz1P1y0yIxD_l5hlp_ukRsAbfwmrIed0hOoaYo7_X3vYD-1OyEJsftxoXtVNJbitowwEXWbZPlq6pZxOZkTFtyHVKlmkohwjkKlQi1JnTZx7todLBUM',
+    imageUrl: mallorcaFincaImg,
     imageAlt: 'Minimalist limestone finca villa in Mallorca with rectangular lap pool',
     featured: true,
     gridSpan: 'wide',
@@ -224,16 +228,15 @@ export const PROPERTY_LISTINGS: PropertyListing[] = [
     yearCompleted: '2023',
     architect: 'Atelier Aires & Costa',
     description:
-      'A restored Pombaline noble floor featuring tall French shutters, original hand-carved Lioz stonework, and a private winter garden overlooking the Tagus.',
+      'A restored Pombaline noble floor featuring tall French shutters, original hand-carved Lioz stonework, and a private winter courtyard.',
     highlights: [
-      'Restored 18th-century frescoed reception salon',
-      'South-facing limestone terrace with river horizon',
+      'Restored 18th-century stone archway and reception salon',
+      'South-facing limestone courtyard with olive plantings',
       'Acoustic triple-glazed cedar window restorations',
       'Private staff apartment and subterranean storage',
     ],
-    imageUrl:
-      'https://lh3.googleusercontent.com/aida/ALJJyrDOAEE47bmvZsCyH08Js1-H2IKHayOpsRvtTR3euWUvLWVvZAT_d0VK9__MiZ7YUgJmYINaxAzP95RbmL16CXbW2FWieZ_EAhg9hOmYQgUBhA9tFfltuA3NuUShvY33ohBieIZfGArbIrvO7fALv1-TBMWO0fjuXjzbyMr8sa_tXk1T_CybCRlXlZjuvzhzdWRAEJFB-teU2mqv4BA5uNmlBtSCnvS3g_31aa7cuJW_Y1HVMk0',
-    imageAlt: 'Lisbon limestone facades in morning light',
+    imageUrl: lisbonCourtyardImg,
+    imageAlt: 'Lisbon limestone courtyard and architectural archway in morning light',
     featured: false,
     gridSpan: 'wide',
   },
@@ -251,7 +254,7 @@ export const PROPERTY_LISTINGS: PropertyListing[] = [
     priceNumericEur: 24000,
     budgetBand: '1-3',
     specsSummary: '4 Bed · 4 Bath · 410 m²',
-    materialSummary: '410 m² · Stucco & Chestnut',
+    materialSummary: '410 m² · Limestone & Chestnut',
     areaSqm: 410,
     yearCompleted: '2021',
     architect: 'Studio Conti Milano',
@@ -263,9 +266,8 @@ export const PROPERTY_LISTINGS: PropertyListing[] = [
       'Private library and temperature-controlled cellar',
       '25 minutes from Milan Malpensa private aviation',
     ],
-    imageUrl:
-      'https://lh3.googleusercontent.com/aida/ALJJyrBt6dOJwdM9ZH7jMpynn95JbdXESIy3UoM8shdhEWdPkmeUEq5ZsdETKAfmQKq_7npDDbYwNQG39PheQoyCRK7xwLcYpSV1Tkm610HYo7i-OMrMw-cQMBed2AcL5gzjREblXuDGjnoUPV_ucYAsrZy3XfKvCACxLn3KYA2KRfG5G0qW75p7NGr9lxL572DkqmC4ofPdJ1cyv3yo0NfyrXZEnwRxOAajgUE6nf3HvzD_g0DMknknsI5x',
-    imageAlt: 'Lake Como shoreline with historic stone villas',
+    imageUrl: heroVillaImg,
+    imageAlt: 'Lake Como villa with cantilevered pool and dark timber detailing at dusk',
     featured: false,
     gridSpan: 'narrow',
   },
@@ -295,9 +297,8 @@ export const PROPERTY_LISTINGS: PropertyListing[] = [
       'Direct footpath access to secluded rocky cove',
       'Full municipal power and private well rights',
     ],
-    imageUrl:
-      'https://lh3.googleusercontent.com/aida/ALJJyrALPWhUvQtWxPaKf9uxjFyshTsQpDtkiCypz7pBk7sUZWlpdsZDENeEpvbLD5UAaQUvefGS02TOfC2tub4PvCID9w_zjku42tF0BPNxKN3ZW21UNiUmXw1e9pd5nULxUgXLt95B2wyYB_cQNFh7nnt-o8xSuqn9JN9bUzJxqazbLwTJieQ6owGAxKaVpvg4anaZBObVOr0g2qr7Cd-cG89MwvcF15jx7ElMZt1Tc77_jUYj-5DukQ',
-    imageAlt: 'Mallorca limestone coastline at golden hour',
+    imageUrl: mallorcaFincaImg,
+    imageAlt: 'Mallorca limestone coastline and terraced grounds at golden hour',
     featured: false,
     gridSpan: 'narrow',
   },
@@ -315,21 +316,20 @@ export const PROPERTY_LISTINGS: PropertyListing[] = [
     priceNumericEur: 15200,
     budgetBand: '1-3',
     specsSummary: '2 Bed · 3 Bath · 215 m²',
-    materialSummary: '215 m² · Exposed Timber & Limestone',
+    materialSummary: '215 m² · Smoked Oak & Travertine',
     areaSqm: 215,
     yearCompleted: '2024',
     architect: 'Bühler & Partner Zurich',
     description:
-      'Long-term executive residence suspended above the Limmat river, pairing historic roof beams with quiet gallery-grade lighting and bespoke furnishings.',
+      'Long-term executive residence suspended above Zurich, pairing warm European oak with quiet gallery-grade lighting and bespoke furnishings.',
     highlights: [
-      'Riverfront loggia overlooking Grossmünster',
+      'Panoramic glazing overlooking lake and alpine peaks',
       'Private study and acoustic soundproofing throughout',
       'Furnished with custom European oak and linen pieces',
       'Flexible 12 to 36 month diplomatic lease terms',
     ],
-    imageUrl:
-      'https://lh3.googleusercontent.com/aida/ALJJyrBvN8_iVqUuReaOPc6mbM7QKhnHnU1_dEkQ3vtZqbjvZ9ct2tlCfRh5uLSGawuiuJv6clNz_Uu0wpKjeClY4_epamO00XUKd8IgL5lrqPWS7uPTWilKlDQgJvj7XxUo3kxatHJsXEQjjmUFG_QWTnDXsMlAbQ04IVW006oK7v5YCS6il3-IwmHpMTQOKgxXeXXSzze2_UqvmD__uetuoyiOXbGGEsdVWNQVPk-oppzBO0s857o',
-    imageAlt: 'Zurich riverfront architecture in crisp morning light',
+    imageUrl: penthouseZurichImg,
+    imageAlt: 'Zurich penthouse living room with floor-to-ceiling windows and alpine lake view',
     featured: false,
     gridSpan: 'wide',
   },
@@ -341,9 +341,8 @@ export const DESTINATIONS: DestinationItem[] = [
     name: 'Lisbon',
     listingsCount: 14,
     countLabel: '14 Curated Listings',
-    imageUrl:
-      'https://lh3.googleusercontent.com/aida/ALJJyrDOAEE47bmvZsCyH08Js1-H2IKHayOpsRvtTR3euWUvLWVvZAT_d0VK9__MiZ7YUgJmYINaxAzP95RbmL16CXbW2FWieZ_EAhg9hOmYQgUBhA9tFfltuA3NuUShvY33ohBieIZfGArbIrvO7fALv1-TBMWO0fjuXjzbyMr8sa_tXk1T_CybCRlXlZjuvzhzdWRAEJFB-teU2mqv4BA5uNmlBtSCnvS3g_31aa7cuJW_Y1HVMk0',
-    imageAlt: 'Lisbon limestone facades in morning light',
+    imageUrl: lisbonCourtyardImg,
+    imageAlt: 'Lisbon limestone archway and courtyard in morning light',
     staggered: false,
   },
   {
@@ -351,9 +350,8 @@ export const DESTINATIONS: DestinationItem[] = [
     name: 'Lake Como',
     listingsCount: 9,
     countLabel: '9 Curated Listings',
-    imageUrl:
-      'https://lh3.googleusercontent.com/aida/ALJJyrBt6dOJwdM9ZH7jMpynn95JbdXESIy3UoM8shdhEWdPkmeUEq5ZsdETKAfmQKq_7npDDbYwNQG39PheQoyCRK7xwLcYpSV1Tkm610HYo7i-OMrMw-cQMBed2AcL5gzjREblXuDGjnoUPV_ucYAsrZy3XfKvCACxLn3KYA2KRfG5G0qW75p7NGr9lxL572DkqmC4ofPdJ1cyv3yo0NfyrXZEnwRxOAajgUE6nf3HvzD_g0DMknknsI5x',
-    imageAlt: 'Lake Como shoreline with historic stone villas',
+    imageUrl: villaComoImg,
+    imageAlt: 'Lake Como shoreline with contemporary limestone villa',
     staggered: true,
   },
   {
@@ -361,9 +359,8 @@ export const DESTINATIONS: DestinationItem[] = [
     name: 'Zurich',
     listingsCount: 11,
     countLabel: '11 Curated Listings',
-    imageUrl:
-      'https://lh3.googleusercontent.com/aida/ALJJyrBvN8_iVqUuReaOPc6mbM7QKhnHnU1_dEkQ3vtZqbjvZ9ct2tlCfRh5uLSGawuiuJv6clNz_Uu0wpKjeClY4_epamO00XUKd8IgL5lrqPWS7uPTWilKlDQgJvj7XxUo3kxatHJsXEQjjmUFG_QWTnDXsMlAbQ04IVW006oK7v5YCS6il3-IwmHpMTQOKgxXeXXSzze2_UqvmD__uetuoyiOXbGGEsdVWNQVPk-oppzBO0s857o',
-    imageAlt: 'Zurich riverfront architecture in crisp morning light',
+    imageUrl: penthouseZurichImg,
+    imageAlt: 'Zurich lakefront penthouse architecture in crisp light',
     staggered: false,
   },
   {
@@ -371,9 +368,8 @@ export const DESTINATIONS: DestinationItem[] = [
     name: 'Mallorca',
     listingsCount: 18,
     countLabel: '18 Curated Listings',
-    imageUrl:
-      'https://lh3.googleusercontent.com/aida/ALJJyrALPWhUvQtWxPaKf9uxjFyshTsQpDtkiCypz7pBk7sUZWlpdsZDENeEpvbLD5UAaQUvefGS02TOfC2tub4PvCID9w_zjku42tF0BPNxKN3ZW21UNiUmXw1e9pd5nULxUgXLt95B2wyYB_cQNFh7nnt-o8xSuqn9JN9bUzJxqazbLwTJieQ6owGAxKaVpvg4anaZBObVOr0g2qr7Cd-cG89MwvcF15jx7ElMZt1Tc77_jUYj-5DukQ',
-    imageAlt: 'Mallorca limestone coastline at golden hour',
+    imageUrl: mallorcaFincaImg,
+    imageAlt: 'Mallorca limestone finca overlooking the Mediterranean at golden hour',
     staggered: true,
   },
 ];
@@ -381,6 +377,7 @@ export const DESTINATIONS: DestinationItem[] = [
 export const SERVICES: ServiceDiscipline[] = [
   {
     id: 'residential-sales',
+    indexLabel: '01',
     icon: 'villa',
     title: 'Residential Sales',
     description:
@@ -389,6 +386,7 @@ export const SERVICES: ServiceDiscipline[] = [
   },
   {
     id: 'property-rentals',
+    indexLabel: '02',
     icon: 'key_vertical',
     title: 'Property Rentals',
     description:
@@ -397,6 +395,7 @@ export const SERVICES: ServiceDiscipline[] = [
   },
   {
     id: 'luxury-real-estate',
+    indexLabel: '03',
     icon: 'architecture',
     title: 'Luxury Real Estate',
     description:
@@ -405,6 +404,7 @@ export const SERVICES: ServiceDiscipline[] = [
   },
   {
     id: 'commercial-properties',
+    indexLabel: '04',
     icon: 'corporate_fare',
     title: 'Commercial Properties',
     description:
@@ -413,6 +413,7 @@ export const SERVICES: ServiceDiscipline[] = [
   },
   {
     id: 'land-and-plots',
+    indexLabel: '05',
     icon: 'landscape',
     title: 'Land & Plots',
     description:
@@ -421,6 +422,7 @@ export const SERVICES: ServiceDiscipline[] = [
   },
   {
     id: 'investment-consultancy',
+    indexLabel: '06',
     icon: 'account_balance',
     title: 'Property Investment Consultancy',
     description:

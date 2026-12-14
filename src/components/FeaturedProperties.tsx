@@ -104,7 +104,7 @@ export function FeaturedProperties({
                   key={property.id}
                   className={`${
                     isWide ? 'lg:col-span-7' : 'lg:col-span-5'
-                  } group bg-warm-ivory/45 border border-stone hover:border-antique-brass rounded-lg p-4 lg:p-6 transition-colors duration-state-change flex flex-col gap-6`}
+                  } group bg-warm-ivory/45 border border-stone hover:border-antique-brass hover:shadow-md rounded-lg p-4 lg:p-6 transition-all duration-state-change flex flex-col gap-6`}
                 >
                   <div
                     className={`relative ${
@@ -118,7 +118,7 @@ export function FeaturedProperties({
                       fallbackTitle={property.title}
                       className="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-image-reveal"
                     />
-                    <span className="absolute top-4 left-4 bg-warm-ivory/95 text-espresso font-body text-label-sm uppercase px-4 py-1 rounded-sm">
+                    <span className="absolute top-4 left-4 bg-warm-ivory/95 text-espresso font-body text-label-sm uppercase px-4 py-1 rounded-sm backdrop-blur-sm">
                       {property.badgeLabel}
                     </span>
                     <button
@@ -148,6 +148,9 @@ export function FeaturedProperties({
                     {isWide ? (
                       <div className="flex flex-col sm:flex-row sm:items-baseline justify-between gap-2">
                         <div>
+                          <span className="font-body text-label-sm uppercase text-antique-brass-dark tracking-widest block mb-1">
+                            {property.architect} · {property.yearCompleted}
+                          </span>
                           <h3 className="font-headline text-headline-md text-espresso">
                             <button
                               type="button"
@@ -165,6 +168,9 @@ export function FeaturedProperties({
                       </div>
                     ) : (
                       <div className="flex flex-col gap-1">
+                        <span className="font-body text-label-sm uppercase text-antique-brass-dark tracking-widest">
+                          {property.architect} · {property.yearCompleted}
+                        </span>
                         <h3 className="font-headline text-headline-sm text-espresso">
                           <button
                             type="button"

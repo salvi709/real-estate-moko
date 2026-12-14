@@ -4,27 +4,47 @@ import { ResilientImage } from './ResilientImage';
 
 interface PropertyModalProps {
   property: PropertyListing | null;
+  allProperties: PropertyListing[];
   isShortlisted: boolean;
   onToggleShortlist: (id: string) => void;
+  onNavigateProperty: (property: PropertyListing) => void;
   onRequestDossier: (property: PropertyListing) => void;
   onClose: () => void;
 }
 
 export function PropertyModal({
   property,
+  allProperties,
   isShortlisted,
   onToggleShortlist,
+  onNavigateProperty,
   onRequestDossier,
   onClose,
 }: PropertyModalProps) {
+  const currentIdx = property ? allProperties.findIndex((p) => p.id === property.id) : -1;
+
+  const handlePrev = () => {
+    if (allProperties.length <= 1 || currentIdx < 0) return;
+    const prevIdx = (currentIdx - 1 + allProperties.length) % allProperties.length;
+    onNavigateProperty(allProperties[prevIdx]);
+  };
+
+  const handleNext = () => {
+    if (allProperties.length <= 1 || currentIdx < 0) return;
+    const nextIdx = (currentIdx + 1) % allProperties.length;
+    onNavigateProperty(allProperties[nextIdx]);
+  };
+
   useEffect(() => {
     if (!property) return;
     const onKey = (e: KeyboardEvent) => {
       if (e.key === 'Escape') onClose();
+      if (e.key === 'ArrowLeft') handlePrev();
+      if (e.key === 'ArrowRight') handleNext();
     };
     window.addEventListener('keydown', onKey);
     return () => window.removeEventListener('keydown', onKey);
-  }, [property, onClose]);
+  });
 
   if (!property) return null;
 
@@ -45,6 +65,7 @@ export function PropertyModal({
             src={property.imageUrl}
             alt={property.imageAlt}
             fallbackTitle={property.title}
+            priority
             className="w-full h-full object-cover"
           />
           <button
@@ -58,6 +79,26 @@ export function PropertyModal({
           <span className="absolute bottom-4 left-4 bg-warm-ivory/95 text-espresso font-body text-label-sm uppercase px-4 py-1 rounded-sm">
             {property.badgeLabel}
           </span>
+          {allProperties.length > 1 && (
+            <div className="absolute bottom-4 right-4 flex items-center gap-2">
+              <button
+                type="button"
+                onClick={handlePrev}
+                aria-label="Previous property"
+                className="inline-flex items-center justify-center w-9 h-9 rounded-full bg-warm-ivory/95 text-espresso border border-stone-border hover:bg-espresso hover:text-warm-ivory transition-colors cursor-pointer"
+              >
+                <span className="material-symbols-outlined text-[18px]">arrow_back</span>
+              </button>
+              <button
+                type="button"
+                onClick={handleNext}
+                aria-label="Next property"
+                className="inline-flex items-center justify-center w-9 h-9 rounded-full bg-warm-ivory/95 text-espresso border border-stone-border hover:bg-espresso hover:text-warm-ivory transition-colors cursor-pointer"
+              >
+                <span className="material-symbols-outlined text-[18px]">arrow_forward</span>
+              </button>
+            </div>
+          )}
         </div>
 
         <div className="p-6 lg:p-12 flex flex-col gap-6">
@@ -215,7 +256,7 @@ export function ShortlistModal({ open, items, onClose, onViewProperty, onRemove 
                     src={item.imageUrl}
                     alt={item.imageAlt}
                     fallbackTitle={item.title}
-                    className="w-20 h-16 rounded-md object-cover shrink-0"
+                    className="w-20 h-16 rounded-md object-cover shrink-0 bg-stone"
                   />
                   <div>
                     <h3 className="font-headline text-title-lg text-espresso">{item.title}</h3>

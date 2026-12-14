@@ -5,6 +5,7 @@ interface ResilientImageProps {
   alt: string;
   className?: string;
   fallbackTitle?: string;
+  priority?: boolean;
 }
 
 export function ResilientImage({
@@ -12,8 +13,10 @@ export function ResilientImage({
   alt,
   className = '',
   fallbackTitle = 'Architectural Monograph',
+  priority = false,
 }: ResilientImageProps) {
   const [failed, setFailed] = useState(false);
+  const [loaded, setLoaded] = useState(false);
 
   if (failed) {
     return (
@@ -35,9 +38,11 @@ export function ResilientImage({
     <img
       src={src}
       alt={alt}
-      referrerPolicy="no-referrer"
+      loading={priority ? 'eager' : 'lazy'}
+      decoding="async"
+      onLoad={() => setLoaded(true)}
       onError={() => setFailed(true)}
-      className={className}
+      className={`${className} transition-opacity duration-300 ${loaded ? 'opacity-100' : 'opacity-0'}`}
     />
   );
 }

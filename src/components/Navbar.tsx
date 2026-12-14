@@ -10,6 +10,7 @@ interface NavbarProps {
 export function Navbar({ onSelectCategory, shortlistCount, onOpenShortlist }: NavbarProps) {
   const [scrolled, setScrolled] = useState(false);
   const [mobileOpen, setMobileOpen] = useState(false);
+  const [activeSection, setActiveSection] = useState<'hero' | 'featured-properties' | 'about-agency'>('hero');
 
   useEffect(() => {
     const handleScroll = () => {
@@ -18,6 +19,32 @@ export function Navbar({ onSelectCategory, shortlistCount, onOpenShortlist }: Na
     window.addEventListener('scroll', handleScroll, { passive: true });
     handleScroll();
     return () => window.removeEventListener('scroll', handleScroll);
+  }, []);
+
+  useEffect(() => {
+    const ids: Array<'hero' | 'featured-properties' | 'about-agency'> = [
+      'hero',
+      'featured-properties',
+      'about-agency',
+    ];
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            const id = entry.target.id as 'hero' | 'featured-properties' | 'about-agency';
+            setActiveSection(id);
+          }
+        });
+      },
+      { rootMargin: '-35% 0px -55% 0px' }
+    );
+
+    ids.forEach((id) => {
+      const el = document.getElementById(id);
+      if (el) observer.observe(el);
+    });
+
+    return () => observer.disconnect();
   }, []);
 
   const handleCategoryNav = (category: SearchCategory) => {
@@ -68,7 +95,11 @@ export function Navbar({ onSelectCategory, shortlistCount, onOpenShortlist }: Na
               e.preventDefault();
               closeAndScroll('hero');
             }}
-            className="relative py-1 font-body text-label-md uppercase tracking-widest text-antique-brass transition-colors duration-state-change whitespace-nowrap shrink-0"
+            className={`relative py-1 font-body text-label-md uppercase tracking-widest transition-colors duration-state-change whitespace-nowrap shrink-0 ${
+              activeSection === 'hero'
+                ? 'text-antique-brass'
+                : 'hover:text-antique-brass'
+            }`}
           >
             Home
           </a>
@@ -78,7 +109,11 @@ export function Navbar({ onSelectCategory, shortlistCount, onOpenShortlist }: Na
               e.preventDefault();
               closeAndScroll('featured-properties');
             }}
-            className="relative py-1 font-body text-label-md uppercase tracking-widest hover:text-antique-brass transition-colors duration-state-change whitespace-nowrap shrink-0"
+            className={`relative py-1 font-body text-label-md uppercase tracking-widest transition-colors duration-state-change whitespace-nowrap shrink-0 ${
+              activeSection === 'featured-properties'
+                ? 'text-antique-brass'
+                : 'hover:text-antique-brass'
+            }`}
           >
             Properties
           </a>
@@ -109,7 +144,11 @@ export function Navbar({ onSelectCategory, shortlistCount, onOpenShortlist }: Na
               e.preventDefault();
               closeAndScroll('about-agency');
             }}
-            className="relative py-1 font-body text-label-md uppercase tracking-widest hover:text-antique-brass transition-colors duration-state-change whitespace-nowrap shrink-0"
+            className={`relative py-1 font-body text-label-md uppercase tracking-widest transition-colors duration-state-change whitespace-nowrap shrink-0 ${
+              activeSection === 'about-agency'
+                ? 'text-antique-brass'
+                : 'hover:text-antique-brass'
+            }`}
           >
             About
           </a>

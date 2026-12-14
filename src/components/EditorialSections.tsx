@@ -31,7 +31,7 @@ export function EditorialIntro() {
 
         {/* Overlapping Layered Image Composition */}
         <div className="lg:col-span-7 relative pb-12 lg:pb-16">
-          <div className="lg:ml-16 overflow-hidden rounded-2xl border border-stone shadow-sm">
+          <div className="lg:ml-16 overflow-hidden rounded-2xl border border-stone shadow-sm bg-stone">
             <ResilientImage
               src={EDITORIAL_IMAGES.editorialIntro.url}
               alt={EDITORIAL_IMAGES.editorialIntro.alt}
@@ -39,7 +39,7 @@ export function EditorialIntro() {
               className="w-full aspect-[4/3] object-cover hover:scale-[1.03] transition-transform duration-image-reveal"
             />
           </div>
-          <div className="hidden sm:block absolute bottom-0 left-0 w-64 lg:w-72 overflow-hidden rounded-xl border-4 border-warm-ivory shadow-lg">
+          <div className="hidden sm:block absolute bottom-0 left-0 w-64 lg:w-72 overflow-hidden rounded-xl border-4 border-warm-ivory shadow-lg bg-stone">
             <ResilientImage
               src={EDITORIAL_IMAGES.editorialCourtyard.url}
               alt={EDITORIAL_IMAGES.editorialCourtyard.alt}
@@ -76,19 +76,19 @@ export function AboutAgency() {
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
         {/* Layered Architectural Imagery */}
         <div className="lg:col-span-6 order-2 lg:order-1 relative pb-12">
-          <div className="overflow-hidden rounded-2xl border border-stone shadow-sm lg:mr-12">
+          <div className="overflow-hidden rounded-2xl border border-stone shadow-sm lg:mr-12 bg-stone">
             <ResilientImage
               src={EDITORIAL_IMAGES.aboutArchitecture.url}
               alt={EDITORIAL_IMAGES.aboutArchitecture.alt}
-              fallbackTitle="Sculptural Staircase"
+              fallbackTitle="Mayfair Gallery Facade"
               className="w-full aspect-[4/3] object-cover hover:scale-[1.03] transition-transform duration-image-reveal"
             />
           </div>
-          <div className="hidden sm:block absolute bottom-0 right-0 w-52 lg:w-60 overflow-hidden rounded-xl border-4 border-warm-ivory shadow-lg">
+          <div className="hidden sm:block absolute bottom-0 right-0 w-52 lg:w-60 overflow-hidden rounded-xl border-4 border-warm-ivory shadow-lg bg-stone">
             <ResilientImage
               src={EDITORIAL_IMAGES.aboutStudioDetail.url}
               alt={EDITORIAL_IMAGES.aboutStudioDetail.alt}
-              fallbackTitle="Atelier Monograph Studio"
+              fallbackTitle="Lake Como Limestone Villa"
               className="w-full aspect-[3/4] object-cover hover:scale-[1.03] transition-transform duration-image-reveal"
             />
           </div>
@@ -153,11 +153,14 @@ export function ServicesSection({ onSelectService }: ServicesSectionProps) {
               className="group bg-pure-white border border-stone hover:border-antique-brass rounded-lg p-8 flex flex-col justify-between gap-6 transition-colors duration-state-change"
             >
               <div className="flex flex-col gap-4">
-                <span className="inline-flex items-center justify-center w-11 h-11 rounded-md bg-warm-ivory text-antique-brass-dark">
-                  <span className="material-symbols-outlined text-title-lg" aria-hidden="true">
-                    {service.icon}
+                <div className="flex items-center justify-between">
+                  <span className="inline-flex items-center justify-center w-11 h-11 rounded-md bg-warm-ivory text-antique-brass-dark">
+                    <span className="material-symbols-outlined text-title-lg" aria-hidden="true">
+                      {service.icon}
+                    </span>
                   </span>
-                </span>
+                  <span className="font-body text-label-md text-muted-taupe tabular-nums">{service.indexLabel}</span>
+                </div>
                 <h3 className="font-headline text-headline-sm text-espresso">{service.title}</h3>
                 <p className="font-body text-body-md text-muted-taupe text-pretty">{service.description}</p>
               </div>

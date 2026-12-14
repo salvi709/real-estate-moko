@@ -234,8 +234,10 @@ export default function App() {
 
       <PropertyModal
         property={selectedProperty}
+        allProperties={filteredProperties.length > 0 ? filteredProperties : PROPERTY_LISTINGS}
         isShortlisted={selectedProperty ? shortlistIds.includes(selectedProperty.id) : false}
         onToggleShortlist={handleToggleShortlist}
+        onNavigateProperty={setSelectedProperty}
         onRequestDossier={handleRequestDossier}
         onClose={() => setSelectedProperty(null)}
       />

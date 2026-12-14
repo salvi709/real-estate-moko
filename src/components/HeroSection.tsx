@@ -11,7 +11,11 @@ export function HeroSection({ onViewProperty }: HeroSectionProps) {
   const [monographIndex, setMonographIndex] = useState(0);
   const activeMonograph = featuredMonographs[monographIndex] ?? featuredMonographs[0];
 
-  const handleCycleMonograph = () => {
+  const handlePrevMonograph = () => {
+    setMonographIndex((prev) => (prev - 1 + featuredMonographs.length) % featuredMonographs.length);
+  };
+
+  const handleNextMonograph = () => {
     setMonographIndex((prev) => (prev + 1) % featuredMonographs.length);
   };
 
@@ -22,6 +26,7 @@ export function HeroSection({ onViewProperty }: HeroSectionProps) {
           src={EDITORIAL_IMAGES.heroVilla.url}
           alt={EDITORIAL_IMAGES.heroVilla.alt}
           fallbackTitle="Atelier Estates"
+          priority
           className="absolute inset-0 w-full h-full object-cover"
         />
 
@@ -31,7 +36,7 @@ export function HeroSection({ onViewProperty }: HeroSectionProps) {
         <div className="relative z-10 grid grid-cols-1 lg:grid-cols-12 items-end gap-8 pt-32 pb-6">
           {/* Asymmetric Left Editorial Block */}
           <div className="lg:col-span-7 xl:col-span-8 flex flex-col gap-6 hero-enter">
-            <div className="inline-flex items-center gap-2 self-start bg-espresso-deep/75 border border-warm-ivory/20 rounded-sm px-4 py-1.5">
+            <div className="inline-flex items-center gap-2 self-start bg-espresso-deep/75 border border-warm-ivory/20 rounded-sm px-4 py-1.5 backdrop-blur-sm">
               <span className="font-body text-label-sm uppercase text-warm-ivory tracking-widest whitespace-nowrap">
                 International Architectural Advisory
               </span>
@@ -66,20 +71,38 @@ export function HeroSection({ onViewProperty }: HeroSectionProps) {
 
           {/* Asymmetric Right Floating Architectural Detail Card */}
           <div className="lg:col-span-5 xl:col-span-4 flex flex-col lg:items-end justify-end gap-6 hero-enter hero-enter-delay-2">
-            <div className="bg-espresso-deep/85 border border-warm-ivory/20 rounded-xl p-6 max-w-xs w-full flex flex-col gap-2.5 backdrop-blur-sm shadow-lg">
-              <div className="flex items-center justify-between gap-4">
+            <div className="bg-espresso-deep/85 border border-warm-ivory/20 rounded-xl p-6 max-w-xs w-full flex flex-col gap-3 backdrop-blur-md shadow-lg">
+              <div className="flex items-center justify-between gap-2">
                 <span className="font-body text-label-sm uppercase text-antique-brass tracking-widest whitespace-nowrap">
                   Featured Monograph
                 </span>
-                <button
-                  type="button"
-                  onClick={handleCycleMonograph}
-                  title="Cycle featured monograph"
-                  className="font-body text-label-sm uppercase text-warm-ivory/80 hover:text-antique-brass tabular-nums transition-colors cursor-pointer whitespace-nowrap shrink-0"
-                >
-                  {activeMonograph.monographCode}
-                </button>
+                <div className="flex items-center gap-1 shrink-0">
+                  <button
+                    type="button"
+                    onClick={handlePrevMonograph}
+                    aria-label="Previous featured monograph"
+                    className="inline-flex items-center justify-center w-6 h-6 rounded-sm text-warm-ivory/75 hover:text-antique-brass hover:bg-warm-ivory/10 transition-colors cursor-pointer"
+                  >
+                    <span className="material-symbols-outlined text-[16px]" aria-hidden="true">
+                      chevron_left
+                    </span>
+                  </button>
+                  <span className="font-body text-label-sm uppercase text-warm-ivory/80 tabular-nums whitespace-nowrap px-0.5">
+                    {activeMonograph.monographCode}
+                  </span>
+                  <button
+                    type="button"
+                    onClick={handleNextMonograph}
+                    aria-label="Next featured monograph"
+                    className="inline-flex items-center justify-center w-6 h-6 rounded-sm text-warm-ivory/75 hover:text-antique-brass hover:bg-warm-ivory/10 transition-colors cursor-pointer"
+                  >
+                    <span className="material-symbols-outlined text-[16px]" aria-hidden="true">
+                      chevron_right
+                    </span>
+                  </button>
+                </div>
               </div>
+
               <button
                 type="button"
                 onClick={() => onViewProperty(activeMonograph)}
@@ -91,6 +114,12 @@ export function HeroSection({ onViewProperty }: HeroSectionProps) {
                 <p className="font-body text-body-sm text-warm-ivory/80 tabular-nums mt-1.5">
                   {activeMonograph.materialSummary} · {activeMonograph.priceDisplay}
                 </p>
+                <span className="inline-flex items-center gap-1 font-body text-label-sm uppercase text-antique-brass tracking-widest mt-3 group-hover:translate-x-0.5 transition-transform">
+                  <span>Inspect Monograph</span>
+                  <span className="material-symbols-outlined text-[14px]" aria-hidden="true">
+                    north_east
+                  </span>
+                </span>
               </button>
             </div>
 
